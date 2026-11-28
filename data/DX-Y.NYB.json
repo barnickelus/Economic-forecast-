@@ -6,21 +6,21 @@
     "sectorETF": "UUP",
     "typicalVolAnnual": 0.08
   },
-  "fetchedAt": "2026-11-28T12:29:09.436Z",
+  "fetchedAt": "2026-11-28T20:26:58.207Z",
   "sources": {
     "asset": "yahoo:DX-Y.NYB",
     "sector": "yahoo:UUP"
   },
   "log": [
-    "✓ DX-Y.NYB: $104.01 (+0.33%)",
+    "✓ DX-Y.NYB: $104.03 (+0.35%)",
     "✓ DX-Y.NYB history: 1257 bars (5.0y)",
     "✓ sector UUP: $29.72 (+0.41%)"
   ],
   "asset": {
-    "spot": 104.014,
+    "spot": 104.035,
     "prev": 103.66999816894531,
-    "change": 0.3440018310546833,
-    "changePct": 0.3318239000005405
+    "change": 0.3650018310546841,
+    "changePct": 0.35208048374792156
   },
   "series": [
     99.69999694824219,
@@ -11466,14 +11466,14 @@
   },
   "sectorName": "UUP",
   "display": {
-    "spot": 104.014,
+    "spot": 104.035,
     "prev": 103.66999816894531,
-    "change": 0.3440018310546833,
-    "changePct": 0.3318239000005405,
+    "change": 0.3650018310546841,
+    "changePct": 0.35208048374792156,
     "source": "DX-Y.NYB"
   },
   "macro": {
-    "fetchedAt": "2026-11-28T12:29:06.929Z",
+    "fetchedAt": "2026-11-28T20:26:56.294Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
@@ -11482,10 +11482,10 @@
       "✓ ^TNX"
     ],
     "dxy": {
-      "spot": 104.014,
+      "spot": 104.035,
       "prev": 103.66999816894531,
-      "change": 0.3440018310546833,
-      "changePct": 0.3318239000005405
+      "change": 0.3650018310546841,
+      "changePct": 0.35208048374792156
     },
     "oil": {
       "spot": 83.08,
