@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:27:22.298Z",
+  "generatedAt": "2026-11-29T23:15:02.922Z",
   "tickers": [
     {
       "ticker": "SI=F",
@@ -7,7 +7,7 @@
       "name": "Silver",
       "assetClass": "commodity",
       "spot": 43.702,
-      "changePct": 9.11315797268622,
+      "changePct": 1.2393730983733566,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -17,7 +17,7 @@
       "name": "Gold",
       "assetClass": "commodity",
       "spot": 3668.5,
-      "changePct": 3.7530388975433135,
+      "changePct": 0.7940405969974649,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 59759.42,
-      "changePct": 0.7383473139314368,
+      "spot": 58896.77,
+      "changePct": -0.7158491175326421,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -87,7 +87,7 @@
       "name": "Crude Oil",
       "assetClass": "commodity",
       "spot": 83.08,
-      "changePct": -0.7170175704918965,
+      "changePct": -0.0000022039656341471915,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 104.035,
-      "changePct": 0.35208048374792156,
+      "spot": 103.996,
+      "changePct": -0.013462297801065216,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -117,7 +117,7 @@
       "name": "Copper",
       "assetClass": "commodity",
       "spot": 5.6005,
-      "changePct": 5.025785654610016,
+      "changePct": 1.5135000658600557,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -137,7 +137,7 @@
       "name": "BZ=F",
       "assetClass": "equity",
       "spot": 90.84,
-      "changePct": -3.984780241021447,
+      "changePct": -4.819784496789319,
       "healthyCount": 2,
       "totalCount": 2
     }
