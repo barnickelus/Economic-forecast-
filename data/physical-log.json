@@ -2950,5 +2950,29 @@
    }
   ],
   "slvOunces": null
+ },
+ {
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T01:59:41.723Z",
+  "front": 43.702,
+  "shortRatePct": 4.153,
+  "curve": [
+   {
+    "sym": "SIH27.CMX",
+    "price": 43.702,
+    "spreadPct": 0,
+    "annualizedPct": null,
+    "impliedLeasePct": null,
+    "isFront": true
+   },
+   {
+    "sym": "SIK27.CMX",
+    "price": 44.098,
+    "spreadPct": 0.91,
+    "annualizedPct": 1.86,
+    "impliedLeasePct": 2.29
+   }
+  ],
+  "slvOunces": null
  }
 ]
