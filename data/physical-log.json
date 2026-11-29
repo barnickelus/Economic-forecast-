@@ -2953,7 +2953,7 @@
  },
  {
   "date": "2026-11-29",
-  "fetchedAt": "2026-11-29T01:59:41.723Z",
+  "fetchedAt": "2026-11-29T21:15:19.147Z",
   "front": 43.702,
   "shortRatePct": 4.153,
   "curve": [
@@ -2969,8 +2969,8 @@
     "sym": "SIK27.CMX",
     "price": 44.098,
     "spreadPct": 0.91,
-    "annualizedPct": 1.86,
-    "impliedLeasePct": 2.29
+    "annualizedPct": 1.87,
+    "impliedLeasePct": 2.28
    }
   ],
   "slvOunces": null
