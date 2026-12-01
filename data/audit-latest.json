@@ -1,11 +1,11 @@
 {
- "audited_commit": "4b0adbe9c93d0f2479196f250c4c0b83e1f0f917",
- "entries": 145,
+ "audited_commit": "833b2ab16c9ca98eb30c08f8f1a3562bbad8b4a1",
+ "entries": 146,
  "immutability": {
   "core_field_changes": [],
   "entries_removed_from_history": [],
   "entries_with_any_commitment_change": 48,
-  "entries_with_claimed_record_time": 93,
+  "entries_with_claimed_record_time": 94,
   "entries_with_core_field_changes": 0,
   "max_seconds_between_claimed_record_time_and_commit": 206,
   "other_field_changes": {
@@ -14,32 +14,32 @@
   }
  },
  "integrity_failures": [],
- "last_price_date": "2026-11-30",
+ "last_price_date": "2026-12-01",
  "log_path": "data/tilt-log.json",
  "other_logs": {
   "data/shadow-v14.json": {
    "differs_from_final_close": 0,
    "examples": [],
    "hit_flag_differs": 0,
-   "horizon_scores": 322,
+   "horizon_scores": 325,
    "not_yet_verifiable": 0
   },
   "data/shadow-v15.json": {
    "differs_from_final_close": 0,
    "examples": [],
    "hit_flag_differs": 0,
-   "horizon_scores": 244,
+   "horizon_scores": 247,
    "not_yet_verifiable": 0
   }
  },
  "precommitment": {
   "first_authors": {
    "Claude": 48,
-   "github-actions[bot]": 97
+   "github-actions[bot]": 98
   },
-  "on_record_before_any_later_close": 89,
+  "on_record_before_any_later_close": 90,
   "sessions_closed_before_first_commit": {
-   "0": 89,
+   "0": 90,
    "1": 3,
    "2": 1,
    "3": 2,
@@ -47,18 +47,18 @@
    "5+": 49
   }
  },
- "price_bars": 1258,
+ "price_bars": 1257,
  "price_path": "data/SI_F.json",
  "price_stability": {
   "changed": [],
-  "final_bars_checked": 129
+  "final_bars_checked": 130
  },
- "primary_entries": 99,
+ "primary_entries": 100,
  "reproduction": {
   "differs_from_final_close": 0,
   "final_but_unscored": 0,
   "hit_flag_differs": 0,
-  "horizon_scores": 400,
+  "horizon_scores": 403,
   "max_abs_pct_difference": null,
   "median_abs_pct_difference": null,
   "mismatches": [],
@@ -72,38 +72,36 @@
   "all_primary": {
    "by_horizon": {
     "t+10": {
-     "always_bullish_rate": 0.301,
-     "brier": 0.2566,
-     "calls": 73,
-     "engine_hits": 36,
-     "engine_rate": 0.493,
+     "always_bullish_rate": 0.297,
+     "brier": 0.2601,
+     "calls": 74,
+     "engine_hits": 37,
+     "engine_rate": 0.5,
      "independent_calls_each": [
-      9,
-      6,
       5,
       8,
       8,
       7,
       8,
-      7,
+      8,
+      9,
+      6,
       9,
       6
      ],
      "independent_rate_max": 0.833,
      "independent_rate_min": 0.222,
      "independent_subsamples": 10,
-     "momentum_calls": 73,
-     "momentum_rate": 0.658
+     "momentum_calls": 74,
+     "momentum_rate": 0.662
     },
     "t+20": {
-     "always_bullish_rate": 0.277,
-     "brier": 0.2632,
-     "calls": 65,
-     "engine_hits": 33,
-     "engine_rate": 0.508,
+     "always_bullish_rate": 0.273,
+     "brier": 0.2647,
+     "calls": 66,
+     "engine_hits": 34,
+     "engine_rate": 0.515,
      "independent_calls_each": [
-      3,
-      2,
       2,
       4,
       3,
@@ -119,37 +117,39 @@
       4,
       4,
       4,
+      3,
       2,
       2,
+      3,
       2
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
      "independent_subsamples": 20,
-     "momentum_calls": 65,
-     "momentum_rate": 0.554
+     "momentum_calls": 66,
+     "momentum_rate": 0.561
     },
     "t+5": {
-     "always_bullish_rate": 0.421,
-     "brier": 0.2675,
-     "calls": 76,
+     "always_bullish_rate": 0.429,
+     "brier": 0.2661,
+     "calls": 77,
      "engine_hits": 33,
-     "engine_rate": 0.434,
+     "engine_rate": 0.429,
      "independent_calls_each": [
-      17,
       14,
-      13,
       18,
+      14,
+      17,
       14
      ],
      "independent_rate_max": 0.786,
      "independent_rate_min": 0.214,
      "independent_subsamples": 5,
-     "momentum_calls": 76,
-     "momentum_rate": 0.566
+     "momentum_calls": 77,
+     "momentum_rate": 0.558
     }
    },
-   "entries": 99
+   "entries": 100
   },
   "committed_late": {
    "by_horizon": {
@@ -160,8 +160,6 @@
      "engine_hits": 16,
      "engine_rate": 0.41,
      "independent_calls_each": [
-      6,
-      3,
       3,
       4,
       4,
@@ -169,7 +167,9 @@
       3,
       4,
       6,
-      4
+      4,
+      6,
+      3
      ],
      "independent_rate_max": 0.667,
      "independent_rate_min": 0.25,
@@ -185,8 +185,6 @@
      "engine_rate": 0.462,
      "independent_calls_each": [
       2,
-      1,
-      2,
       3,
       2,
       1,
@@ -203,7 +201,9 @@
       2,
       2,
       2,
-      2
+      2,
+      2,
+      1
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
@@ -218,11 +218,11 @@
      "engine_hits": 12,
      "engine_rate": 0.308,
      "independent_calls_each": [
-      8,
-      6,
       7,
       10,
-      8
+      8,
+      8,
+      6
      ],
      "independent_rate_max": 0.571,
      "independent_rate_min": 0.0,
@@ -236,38 +236,36 @@
   "on_record_first": {
    "by_horizon": {
     "t+10": {
-     "always_bullish_rate": 0.206,
-     "brier": 0.2715,
-     "calls": 34,
-     "engine_hits": 20,
-     "engine_rate": 0.588,
+     "always_bullish_rate": 0.2,
+     "brier": 0.2786,
+     "calls": 35,
+     "engine_hits": 21,
+     "engine_rate": 0.6,
      "independent_calls_each": [
-      3,
-      3,
       2,
       4,
       4,
       5,
       5,
+      4,
       3,
+      2,
       3,
-      2
+      3
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
      "independent_subsamples": 10,
-     "momentum_calls": 34,
-     "momentum_rate": 0.824
+     "momentum_calls": 35,
+     "momentum_rate": 0.829
     },
     "t+20": {
-     "always_bullish_rate": 0.269,
-     "brier": 0.2774,
-     "calls": 26,
-     "engine_hits": 15,
-     "engine_rate": 0.577,
+     "always_bullish_rate": 0.259,
+     "brier": 0.2805,
+     "calls": 27,
+     "engine_hits": 16,
+     "engine_rate": 0.593,
      "independent_calls_each": [
-      1,
-      1,
       1,
       1,
       2,
@@ -281,37 +279,40 @@
       2,
       2,
       3,
-      2
+      2,
+      1,
+      1,
+      1
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
-     "independent_subsamples": 16,
-     "momentum_calls": 26,
-     "momentum_rate": 0.769
+     "independent_subsamples": 17,
+     "momentum_calls": 27,
+     "momentum_rate": 0.778
     },
     "t+5": {
-     "always_bullish_rate": 0.243,
-     "brier": 0.2657,
-     "calls": 37,
+     "always_bullish_rate": 0.263,
+     "brier": 0.2629,
+     "calls": 38,
      "engine_hits": 21,
-     "engine_rate": 0.568,
+     "engine_rate": 0.553,
      "independent_calls_each": [
-      9,
+      7,
       8,
       6,
-      8,
-      6
+      9,
+      8
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.333,
      "independent_subsamples": 5,
-     "momentum_calls": 37,
-     "momentum_rate": 0.73
+     "momentum_calls": 38,
+     "momentum_rate": 0.711
     }
    },
-   "entries": 51,
+   "entries": 52,
    "first": "2026-07-20 00:50",
-   "last": "2026-11-27 21:00"
+   "last": "2026-11-30 21:00"
   }
  },
  "schema": "synapse-forward-log-audit:0"
