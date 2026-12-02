@@ -4233,14 +4233,15 @@
   "p10": 46.785,
   "pct10": -7.76,
   "hit10": false,
-  "p20": null,
-  "pct20": null,
-  "hit20": null,
+  "p20": 42.798,
+  "pct20": -15.62,
+  "hit20": false,
   "dup": false,
   "momoDir": "bearish",
   "scoredFrom": "ohlc-v4",
   "momoHit5": false,
-  "momoHit10": true
+  "momoHit10": true,
+  "momoHit20": true
  },
  {
   "t": "2026-11-03 21:00",
@@ -4603,16 +4604,17 @@
   "p5": 43.147,
   "pct5": -7.78,
   "hit5": false,
-  "p10": null,
-  "pct10": null,
-  "hit10": null,
+  "p10": 42.798,
+  "pct10": -8.52,
+  "hit10": false,
   "p20": null,
   "pct20": null,
   "hit20": null,
   "dup": false,
   "momoDir": "bearish",
   "scoredFrom": "ohlc-v4",
-  "momoHit5": true
+  "momoHit5": true,
+  "momoHit10": true
  },
  {
   "t": "2026-11-17 21:00",
@@ -4778,9 +4780,9 @@
   },
   "source": "auto",
   "contractsSeen": 20,
-  "p5": null,
-  "pct5": null,
-  "hit5": null,
+  "p5": 42.798,
+  "pct5": -0.81,
+  "hit5": false,
   "p10": null,
   "pct10": null,
   "hit10": null,
@@ -4789,7 +4791,8 @@
   "hit20": null,
   "dup": false,
   "momoDir": "bearish",
-  "scoredFrom": "ohlc-v4"
+  "scoredFrom": "ohlc-v4",
+  "momoHit5": true
  },
  {
   "t": "2026-11-24 21:00",
@@ -4911,6 +4914,41 @@
    "oilChg5": -1.88,
    "oilPct120": 28.3,
    "chg": -0.58,
+   "regimeLevel": null
+  },
+  "source": "auto",
+  "contractsSeen": 20,
+  "p5": null,
+  "pct5": null,
+  "hit5": null,
+  "p10": null,
+  "pct10": null,
+  "hit10": null,
+  "p20": null,
+  "pct20": null,
+  "hit20": null,
+  "dup": false,
+  "momoDir": "bearish",
+  "scoredFrom": "ohlc-v4"
+ },
+ {
+  "t": "2026-12-01 21:00",
+  "recorder": "v2",
+  "oddsAt": "2026-12-01T09:53:44.956Z",
+  "recordedAt": "2026-12-02T11:44:14.539Z",
+  "inputsAt": "2026-12-01T09:53:44.956Z",
+  "spot": 42.798,
+  "tilt": "bearish",
+  "confidence": 40,
+  "headline": "Iran/oil channel only: stagflation tilt, oil rising +4.9% with unclear (no deep anchors). One channel’s read — other channels not modeled he",
+  "flags": [
+   "physical-stress"
+  ],
+  "inputs": {
+   "oilChg": 4.87,
+   "oilChg5": 7.78,
+   "oilPct120": 50.8,
+   "chg": -0.28,
    "regimeLevel": null
   },
   "source": "auto",
