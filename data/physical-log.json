@@ -4851,5 +4851,52 @@
     }
    ]
   }
+ },
+ {
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T00:09:12.640Z",
+  "front": 46.5,
+  "shortRatePct": 4.218,
+  "curve": [
+   {
+    "sym": "SIH27.CMX",
+    "price": 46.5,
+    "spreadPct": 0,
+    "annualizedPct": null,
+    "impliedLeasePct": null,
+    "isFront": true
+   },
+   {
+    "sym": "SIK27.CMX",
+    "price": 46.9,
+    "spreadPct": 0.86,
+    "annualizedPct": 1.83,
+    "impliedLeasePct": 2.39
+   },
+   {
+    "sym": "SIN27.CMX",
+    "price": 47.19,
+    "spreadPct": 1.48,
+    "annualizedPct": 2.32,
+    "impliedLeasePct": 1.9
+   }
+  ],
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.3,
+     "leaseV2": -1.08
+    },
+    {
+     "sym": "SIN27.CMX",
+     "annualizedV2": 4.45,
+     "leaseV2": -0.23
+    }
+   ]
+  }
  }
 ]
