@@ -303,6 +303,30 @@ Purpose: structured, falsifiable read of silver's regime — NOT a price oracle.
    2026-08-27..09-25 are roll artifacts — they count toward NO stress event.
    Tickers rolled to SIH27/SIK27 (SIK27 unverified until the first run logs
    it). Roll again when SIH27 is within ~60d (late Jan 2027).
+   TENOR ARTIFACT (found 2026-12-05; rule below committed BEFORE the corrected
+   series was computed): the lease formula annualized each leg's spread to
+   the FRONT over the leg's time from TODAY, but the front is itself a
+   future months out, so the spread only spans T_leg - T_front. The error
+   is a sawtooth: small when the front is near expiry, large right after
+   SI=F rolls. On the 2026-11-25 Dec->Mar roll, SIK27's "lease" jumped from
+   ~0.0-0.6% to 2.1-3.1% with no change in the curve (Mar-May spread
+   0.5-1.1% over ~2 months = ~5%/yr carry, i.e. a NEGATIVE lease). The
+   panel showed STRESS from 2026-11-27 and stamped `physical-stress` on
+   two clean verdicts (2026-11-25, 2026-12-01). Not a physical event.
+   RULE (lease v2, `scripts/lease.js`): carry is measured between two
+   contracts with KNOWN expiries — ann = ln(F_b/F_a)/(T_b - T_a), lease =
+   13wk bill - ann — where a = the front contract (the listed leg trading
+   at the front; if none, the active month (H,K,N,U,Z) immediately before
+   the first listed leg, priced at SI=F) and b = each later listed leg at
+   least 45 days past a. Expiry = third-to-last weekday of the delivery
+   month. Stress is judged on lease v2 only, with the same thresholds
+   (>2.0% absolute, or +100bp in 10 logged days with the same anchor and
+   legs on both dates). Historical rows get `leaseV2` fields added by the
+   same code; the original v1 fields stay as logged. The two artifact
+   flags stay in the committed `flags` (audit-locked) and carry
+   `flagArtifacts: ['physical-stress']`; when the physical-stress referee
+   matures, report its result with and without them. Curve legs now
+   SIH27/SIK27/SIN27 so two non-front legs survive each roll.
 10. Verdict hygiene (built 2026-07-21): logBtn warns when a directional call
    merely extrapolates a ≥3% 5-session move (the May failure pattern, 20% hit
    rate). The Fed-channel text in Channel Scope now carries the falsified-as-
