@@ -6,7 +6,7 @@
     "sectorETF": "SPY",
     "typicalVolAnnual": 0.3
   },
-  "fetchedAt": "2026-12-05T03:10:52.374Z",
+  "fetchedAt": "2026-12-05T12:18:35.756Z",
   "sources": {
     "asset": "yahoo:^IRX",
     "sector": "yahoo:SPY"
@@ -11455,7 +11455,7 @@
     "source": "^IRX"
   },
   "macro": {
-    "fetchedAt": "2026-12-05T03:10:48.193Z",
+    "fetchedAt": "2026-12-05T12:18:33.275Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
@@ -11470,10 +11470,10 @@
       "changePct": -0.09044260729181623
     },
     "oil": {
-      "spot": 83.07,
+      "spot": 83.15,
       "prev": 84.36000061035156,
-      "change": -1.2900006103515693,
-      "changePct": -1.5291614521317074
+      "change": -1.2100006103515568,
+      "changePct": -1.4343297790387657
     },
     "vix": {
       "spot": 21.67,

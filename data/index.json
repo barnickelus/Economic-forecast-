@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T03:10:48.810Z",
+  "generatedAt": "2026-12-05T12:18:33.625Z",
   "tickers": [
     {
       "ticker": "SI=F",
       "filename": "SI_F.json",
       "name": "Silver",
       "assetClass": "commodity",
-      "spot": 46.5,
-      "changePct": 1.2498395868504824,
+      "spot": 46.123,
+      "changePct": 0.42895379063020556,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -16,8 +16,8 @@
       "filename": "GC_F.json",
       "name": "Gold",
       "assetClass": "commodity",
-      "spot": 3820.1,
-      "changePct": 1.3047309377178185,
+      "spot": 3783.3,
+      "changePct": 0.3288365636155729,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 43864.02,
-      "changePct": -16.862624037632045,
+      "spot": 42778.08,
+      "changePct": -5.688506149217141,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -86,8 +86,8 @@
       "filename": "CL_F.json",
       "name": "Crude Oil",
       "assetClass": "commodity",
-      "spot": 83.07,
-      "changePct": -1.5291614521317074,
+      "spot": 83.15,
+      "changePct": -1.4343297790387657,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -116,8 +116,8 @@
       "filename": "HG_F.json",
       "name": "Copper",
       "assetClass": "commodity",
-      "spot": 5.6765,
-      "changePct": 1.0412952859495133,
+      "spot": 5.6555,
+      "changePct": 0.6674967831740476,
       "healthyCount": 2,
       "totalCount": 2
     },
