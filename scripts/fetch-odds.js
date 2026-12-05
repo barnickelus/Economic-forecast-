@@ -336,7 +336,7 @@ async function fetchSlvOunces() {
     // still listed as deferred). A leg within 0.05% of the front is the front.
     const isFront = silverFront != null && Math.abs(px - silverFront) / silverFront < 0.0005;
     if (isFront) {
-      console.log('⚠ curve "' + sym + '" trades AT the front (spread 0) — it IS the front month now. Lease not computed. ROLL silverCurve in data/odds-topics.json');
+      console.log('· curve "' + sym + '" trades at the front (spread 0): it is the front month and serves as the lease v2 anchor')
     } else if (silverFront && T != null && T >= 60 / 365.25) {
       annualizedPct = +((Math.log(px / silverFront) / T) * 100).toFixed(2);
       if (shortRatePct != null) impliedLeasePct = +(shortRatePct - annualizedPct).toFixed(2);
@@ -359,7 +359,9 @@ async function fetchSlvOunces() {
     const pi = plog.findIndex(r => r.date === today0);
     if (pi >= 0) plog[pi] = row; else plog.push(row);
     fs.writeFileSync(PHYS_FILE, JSON.stringify(plog, null, 1));
-    console.log('✓ physical: front ' + silverFront + ' · curve [' + curve.map(c => c.sym + ' ' + (c.spreadPct >= 0 ? '+' : '') + c.spreadPct + '%' + (c.impliedLeasePct != null ? ' lease~' + c.impliedLeasePct + '%' : '')).join(', ') + ']' + (shortRatePct != null ? ' · 13wk bill ' + shortRatePct + '%' : '') + (slvOunces ? ' · SLV ' + Math.round(slvOunces / 1e6) + 'M oz' : ''));
+    console.log('✓ physical: front ' + silverFront + ' · curve [' + curve.map(c => c.sym + ' ' + (c.spreadPct >= 0 ? '+' : '') + c.spreadPct + '%').join(', ') + ']' +
+      (row.leaseV2 ? ' · lease v2 (anchor ' + row.leaseV2.anchor + '): ' + row.leaseV2.legs.map(l => l.sym + ' ' + l.leaseV2 + '%').join(', ') : ' · lease v2 unavailable') +
+      (shortRatePct != null ? ' · 13wk bill ' + shortRatePct + '%' : '') + (slvOunces ? ' · SLV ' + Math.round(slvOunces / 1e6) + 'M oz' : ''));
   }
 
   // load existing log
