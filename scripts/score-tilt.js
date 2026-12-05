@@ -232,6 +232,25 @@ for (const [VARIANT, SHADOW_NAME, COUNT_FROM] of [['v14', 'shadow-v14.json', nul
     spans.sort((a, b) => a[1] - b[1]); let last = -1, indep = 0; for (const [a, b] of spans) if (a >= last) { indep++; last = b; }
     if (both) console.log('  v13 vs ' + VARIANT + ' shadow (shared scored t+5/t+10' + (COUNT_FROM ? ', from ' + COUNT_FROM : '') + '): v13 ' + Math.round(cHit / both * 100) + '% · ' + VARIANT + ' ' + Math.round(sHit / both * 100) + '% · momentum ' + Math.round(mHit / both * 100) + '% on ' + both + ' calls · ' + indep + '/15 independent t+5 windows toward the promotion gate');
     else console.log('  ' + VARIANT + ' shadow: ' + shadow.length + ' logged, none scored on shared dates yet' + (COUNT_FROM ? ' (counting from ' + COUNT_FROM + ')' : ''));
+    // PROMOTION RULE (pre-committed in engine.js): decided ONCE, the first run the
+    // shadow reaches 15 independent t+5 windows — promote only if the challenger's
+    // pooled t+5/t+10 hit beats BOTH v13 and momentum by >=10pp on the same calls,
+    // else retire. The decision is frozen in data/challenger-status.json.
+    if (both) {
+      const STATUS_FILE = path.join(DATA_DIR, 'challenger-status.json');
+      const status = loadJSON(STATUS_FILE, {}) || {};
+      const pct = x => Math.round(x / both * 1000) / 10;
+      if (!status[VARIANT] && indep >= 15) {
+        const promote = sHit / both * 100 >= cHit / both * 100 + 10 && sHit / both * 100 >= mHit / both * 100 + 10;
+        status[VARIANT] = { verdict: promote ? 'PROMOTE' : 'RETIRED', decidedOn: new Date().toISOString().slice(0, 10),
+          independentT5Windows: indep, sharedCalls: both, challengerHitPct: pct(sHit), v13HitPct: pct(cHit), momentumHitPct: pct(mHit) };
+        fs.writeFileSync(STATUS_FILE, JSON.stringify(status, null, 1));
+      }
+      if (status[VARIANT]) {
+        const v = status[VARIANT];
+        console.log('  ' + VARIANT + ' PROMOTION RULE: ' + v.verdict + ' (decided ' + v.decidedOn + ' at ' + v.independentT5Windows + ' independent windows: ' + VARIANT + ' ' + v.challengerHitPct + '% vs v13 ' + v.v13HitPct + '% vs momentum ' + v.momentumHitPct + '%; needed +10pp over both)');
+      }
+    }
   }
 }
 

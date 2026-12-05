@@ -45,6 +45,7 @@
 const fs = require('fs');
 const path = require('path');
 const Engine = require('./engine.js');
+const Lease = require('./lease.js');
 
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const TILT_FILE = path.join(DATA_DIR, 'tilt-log.json');
@@ -122,29 +123,16 @@ function discriminatorRegime(D) {
   if (so > 0 && sc < 0) return 'SUPPLY SHOCK';
   return 'MIXED / NO READ';
 }
-// A curve leg whose price equals the front IS the front (the front-month rolled
-// into it): its "lease" is the whole bill rate. Ignore such legs — the Aug-27
-// roll manufactured a month of fake STRESS this way.
-const realLegs = row => (row.curve || []).filter(c => c.impliedLeasePct != null && c.spreadPct != null && Math.abs(c.spreadPct) >= 0.05);
 function physicalState(D) {
+  // Lease v2 only (scripts/lease.js): carry between known-expiry contracts. The
+  // v1 field annualized over the wrong tenor and read 2-3% after every front
+  // roll (2026-11-25), stamping fake physical-stress flags.
   const p = (loadJSON(path.join(DATA_DIR, 'physical-log.json'), []) || []).filter(r => r && r.date <= D);
   if (!p.length) return null;
+  const s = Lease.stressV2(p);
   const last = p[p.length - 1];
-  const leases = realLegs(last).map(c => c.impliedLeasePct);
-  const maxLease = leases.length ? Math.max(...leases) : null;
-  // The 10-day spike test is only meaningful when the SAME deferred legs exist
-  // on both dates and neither row spans a front-month roll: a roll changes the
-  // front the spread is measured against, jumping every leg's lease by ~1-2pp
-  // with no physical event (2026-08-27: March lease -0.2% -> +1.7% overnight).
-  let d10 = null;
-  if (maxLease != null && p.length >= 11) {
-    const prevRow = p[p.length - 11], prevLegs = realLegs(prevRow);
-    const same = prevLegs.length && prevLegs.map(c => c.sym).sort().join() === realLegs(last).map(c => c.sym).sort().join();
-    const rolled = [last, prevRow].some(r => (r.curve || []).some(c => c.spreadPct != null && Math.abs(c.spreadPct) < 0.05));
-    if (same && !rolled) d10 = maxLease - Math.max(...prevLegs.map(c => c.impliedLeasePct));
-  }
   return {
-    stress: maxLease != null && (maxLease > 2.0 || (d10 != null && d10 >= 1.0)),
+    stress: !!(s && s.stress),
     backwardated: (last.curve || []).some(c => c.spreadPct != null && c.spreadPct < -0.05),
   };
 }

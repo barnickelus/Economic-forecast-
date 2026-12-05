@@ -1,0 +1,11 @@
+{
+ "v14": {
+  "verdict": "RETIRED",
+  "decidedOn": "2026-12-05",
+  "independentT5Windows": 17,
+  "sharedCalls": 151,
+  "challengerHitPct": 43.7,
+  "v13HitPct": 45,
+  "momentumHitPct": 66.2
+ }
+}

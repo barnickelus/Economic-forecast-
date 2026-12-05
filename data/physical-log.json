@@ -254,7 +254,23 @@
     "impliedLeasePct": 1.27
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.34,
+     "leaseV2": -0.64
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 3.11,
+     "leaseV2": 0.59
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-04",
@@ -277,7 +293,23 @@
     "impliedLeasePct": -0.98
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.2,
+     "leaseV2": -0.47
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 6,
+     "leaseV2": -2.27
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-05",
@@ -300,7 +332,23 @@
     "impliedLeasePct": -0.23
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.53,
+     "leaseV2": -0.81
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.03,
+     "leaseV2": -1.3
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-06",
@@ -323,7 +371,23 @@
     "impliedLeasePct": -0.15
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.38,
+     "leaseV2": -0.65
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.91,
+     "leaseV2": -1.18
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-07",
@@ -346,7 +410,23 @@
     "impliedLeasePct": 0.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.42,
+     "leaseV2": -0.71
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.36,
+     "leaseV2": -0.65
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-08",
@@ -369,7 +449,23 @@
     "impliedLeasePct": 0.1
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.49,
+     "leaseV2": -0.78
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.52,
+     "leaseV2": -0.81
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-09",
@@ -392,7 +488,23 @@
     "impliedLeasePct": 0.09
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.49,
+     "leaseV2": -0.78
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.52,
+     "leaseV2": -0.81
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-10",
@@ -415,7 +527,23 @@
     "impliedLeasePct": -0.19
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.79,
+     "leaseV2": -1.07
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.86,
+     "leaseV2": -1.14
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-11",
@@ -438,7 +566,23 @@
     "impliedLeasePct": 0.08
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.35,
+     "leaseV2": -0.62
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.51,
+     "leaseV2": -0.78
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-12",
@@ -461,7 +605,23 @@
     "impliedLeasePct": 0.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.52,
+     "leaseV2": -0.81
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.26,
+     "leaseV2": -0.55
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-13",
@@ -484,7 +644,23 @@
     "impliedLeasePct": 0.21
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.55,
+     "leaseV2": -0.85
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.29,
+     "leaseV2": -0.58
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-14",
@@ -507,7 +683,23 @@
     "impliedLeasePct": -0.75
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.63,
+     "leaseV2": -0.93
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.44,
+     "leaseV2": -1.74
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-15",
@@ -553,7 +745,23 @@
     "impliedLeasePct": 0.1
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.57,
+     "leaseV2": -0.88
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.35,
+     "leaseV2": -0.65
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-17",
@@ -576,7 +784,23 @@
     "impliedLeasePct": -0.18
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.55,
+     "leaseV2": -0.85
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.67,
+     "leaseV2": -0.96
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-18",
@@ -622,7 +846,23 @@
     "impliedLeasePct": -0.04
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.53,
+     "leaseV2": -0.83
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.46,
+     "leaseV2": -0.76
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-20",
@@ -645,7 +885,23 @@
     "impliedLeasePct": -0.13
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.58,
+     "leaseV2": -0.87
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.54,
+     "leaseV2": -0.84
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-21",
@@ -668,7 +924,23 @@
     "impliedLeasePct": -1
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.58,
+     "leaseV2": -0.87
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.56,
+     "leaseV2": -1.85
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-22",
@@ -691,7 +963,23 @@
     "impliedLeasePct": -0.24
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.65,
+     "leaseV2": -0.94
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.64,
+     "leaseV2": -0.93
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-23",
@@ -714,7 +1002,23 @@
     "impliedLeasePct": -0.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.65,
+     "leaseV2": -0.94
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.64,
+     "leaseV2": -0.93
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-24",
@@ -737,7 +1041,23 @@
     "impliedLeasePct": 0.08
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.41,
+     "leaseV2": -0.71
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.22,
+     "leaseV2": -0.52
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-25",
@@ -760,7 +1080,23 @@
     "impliedLeasePct": -0.29
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.54,
+     "leaseV2": -0.84
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.62,
+     "leaseV2": -0.92
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-26",
@@ -783,7 +1119,23 @@
     "impliedLeasePct": -0.08
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIU26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIZ26.CMX",
+     "annualizedV2": 4.56,
+     "leaseV2": -0.87
+    },
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.37,
+     "leaseV2": -0.68
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-27",
@@ -806,7 +1158,18 @@
     "impliedLeasePct": 1.69
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.63,
+     "leaseV2": -0.95
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-28",
@@ -829,7 +1192,18 @@
     "impliedLeasePct": 1.88
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.27,
+     "leaseV2": -0.54
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-29",
@@ -852,7 +1226,18 @@
     "impliedLeasePct": 1.67
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.73,
+     "leaseV2": -1
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-30",
@@ -875,7 +1260,18 @@
     "impliedLeasePct": 1.77
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.5,
+     "leaseV2": -0.77
+    }
+   ]
+  }
  },
  {
   "date": "2026-08-31",
@@ -898,7 +1294,18 @@
     "impliedLeasePct": 1.77
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.5,
+     "leaseV2": -0.76
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-01",
@@ -921,7 +1328,18 @@
     "impliedLeasePct": 1.84
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.33,
+     "leaseV2": -0.56
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-02",
@@ -944,7 +1362,18 @@
     "impliedLeasePct": 1.29
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.6,
+     "leaseV2": -1.83
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-03",
@@ -967,7 +1396,18 @@
     "impliedLeasePct": 1.72
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.54,
+     "leaseV2": -0.8
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-04",
@@ -990,7 +1430,18 @@
     "impliedLeasePct": 1.73
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.53,
+     "leaseV2": -0.77
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-05",
@@ -1013,7 +1464,18 @@
     "impliedLeasePct": 1.57
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.86,
+     "leaseV2": -1.1
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-06",
@@ -1036,7 +1498,18 @@
     "impliedLeasePct": 1.56
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.86,
+     "leaseV2": -1.1
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-07",
@@ -1059,7 +1532,18 @@
     "impliedLeasePct": 1.66
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.61,
+     "leaseV2": -0.86
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-08",
@@ -1082,7 +1566,18 @@
     "impliedLeasePct": 1.69
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.57,
+     "leaseV2": -0.8
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-09",
@@ -1105,7 +1600,18 @@
     "impliedLeasePct": 1.51
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.02,
+     "leaseV2": -1.21
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-10",
@@ -1128,7 +1634,18 @@
     "impliedLeasePct": 1.55
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.04,
+     "leaseV2": -1.19
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-11",
@@ -1151,7 +1668,18 @@
     "impliedLeasePct": 1.75
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.65,
+     "leaseV2": -0.74
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-12",
@@ -1174,7 +1702,18 @@
     "impliedLeasePct": 1.63
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.89,
+     "leaseV2": -0.98
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-13",
@@ -1197,7 +1736,18 @@
     "impliedLeasePct": 1.71
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.69,
+     "leaseV2": -0.78
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-14",
@@ -1220,7 +1770,18 @@
     "impliedLeasePct": 1.42
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.35,
+     "leaseV2": -1.41
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-15",
@@ -1243,7 +1804,18 @@
     "impliedLeasePct": 1.48
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.24,
+     "leaseV2": -1.28
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-16",
@@ -1266,7 +1838,18 @@
     "impliedLeasePct": 1.67
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.82,
+     "leaseV2": -0.85
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-17",
@@ -1289,7 +1872,18 @@
     "impliedLeasePct": 1.46
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.23,
+     "leaseV2": -1.27
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-18",
@@ -1312,7 +1906,18 @@
     "impliedLeasePct": 1.54
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.07,
+     "leaseV2": -1.09
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-19",
@@ -1335,7 +1940,18 @@
     "impliedLeasePct": 1.46
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.21,
+     "leaseV2": -1.23
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-20",
@@ -1358,7 +1974,18 @@
     "impliedLeasePct": 1.57
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.95,
+     "leaseV2": -0.97
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-21",
@@ -1381,7 +2008,18 @@
     "impliedLeasePct": 1.4
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.31,
+     "leaseV2": -1.32
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-22",
@@ -1404,7 +2042,18 @@
     "impliedLeasePct": 1.42
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.25,
+     "leaseV2": -1.25
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-23",
@@ -1427,7 +2076,18 @@
     "impliedLeasePct": 1.4
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.31,
+     "leaseV2": -1.29
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-24",
@@ -1450,7 +2110,18 @@
     "impliedLeasePct": 1.59
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.99,
+     "leaseV2": -0.93
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-25",
@@ -1473,7 +2144,23 @@
     "impliedLeasePct": 0.15
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.3,
+     "leaseV2": -1.23
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.34,
+     "leaseV2": -2.27
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-26",
@@ -1496,7 +2183,23 @@
     "impliedLeasePct": 0.65
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.19,
+     "leaseV2": -1.12
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.51,
+     "leaseV2": -1.44
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-27",
@@ -1519,7 +2222,23 @@
     "impliedLeasePct": -0.82
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.37,
+     "leaseV2": -1.3
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 7.85,
+     "leaseV2": -3.78
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-28",
@@ -1542,7 +2261,23 @@
     "impliedLeasePct": -0.68
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.34,
+     "leaseV2": -1.28
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 7.57,
+     "leaseV2": -3.51
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-29",
@@ -1565,7 +2300,23 @@
     "impliedLeasePct": 1.48
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.96,
+     "leaseV2": -1.87
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.15,
+     "leaseV2": -0.06
+    }
+   ]
+  }
  },
  {
   "date": "2026-09-30",
@@ -1588,7 +2339,23 @@
     "impliedLeasePct": 0.44
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.23,
+     "leaseV2": -1.2
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.69,
+     "leaseV2": -1.65
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-01",
@@ -1611,7 +2378,23 @@
     "impliedLeasePct": 1.06
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.34,
+     "leaseV2": -1.33
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.65,
+     "leaseV2": -0.64
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-02",
@@ -1634,7 +2417,23 @@
     "impliedLeasePct": 0.71
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.9,
+     "leaseV2": -0.91
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.15,
+     "leaseV2": -1.17
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-03",
@@ -1657,7 +2456,23 @@
     "impliedLeasePct": 0.65
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.05,
+     "leaseV2": -1.05
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.22,
+     "leaseV2": -1.23
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-04",
@@ -1680,7 +2495,23 @@
     "impliedLeasePct": 2.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.63,
+     "leaseV2": -0.63
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 2.72,
+     "leaseV2": 1.28
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-05",
@@ -1703,7 +2534,23 @@
     "impliedLeasePct": 0.83
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.06,
+     "leaseV2": -1.07
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.9,
+     "leaseV2": -0.91
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-06",
@@ -1726,7 +2573,23 @@
     "impliedLeasePct": 1.31
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.08,
+     "leaseV2": -1.05
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.22,
+     "leaseV2": -0.19
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-07",
@@ -1749,7 +2612,23 @@
     "impliedLeasePct": -0.38
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.05,
+     "leaseV2": -1.01
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.8,
+     "leaseV2": -2.76
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-08",
@@ -1772,7 +2651,23 @@
     "impliedLeasePct": 0.6
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.79,
+     "leaseV2": -0.75
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.27,
+     "leaseV2": -1.23
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-09",
@@ -1795,7 +2690,23 @@
     "impliedLeasePct": 0.82
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.31,
+     "leaseV2": -1.26
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.95,
+     "leaseV2": -0.89
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-10",
@@ -1818,7 +2729,23 @@
     "impliedLeasePct": 0.68
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.01,
+     "leaseV2": -0.96
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.13,
+     "leaseV2": -1.08
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-11",
@@ -1841,7 +2768,23 @@
     "impliedLeasePct": 0.66
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.01,
+     "leaseV2": -0.96
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.13,
+     "leaseV2": -1.08
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-12",
@@ -1864,7 +2807,23 @@
     "impliedLeasePct": 1.04
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.33,
+     "leaseV2": -0.28
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.53,
+     "leaseV2": -0.48
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-13",
@@ -1887,7 +2846,23 @@
     "impliedLeasePct": 1.01
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.84,
+     "leaseV2": -0.78
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.57,
+     "leaseV2": -0.5
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-14",
@@ -1910,7 +2885,23 @@
     "impliedLeasePct": 0.59
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.7,
+     "leaseV2": -0.62
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.2,
+     "leaseV2": -1.11
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-15",
@@ -1933,7 +2924,23 @@
     "impliedLeasePct": -0.26
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.96,
+     "leaseV2": -0.87
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.46,
+     "leaseV2": -2.37
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-16",
@@ -1956,7 +2963,23 @@
     "impliedLeasePct": 0.36
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5,
+     "leaseV2": -0.93
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.48,
+     "leaseV2": -1.41
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-17",
@@ -1979,7 +3002,23 @@
     "impliedLeasePct": 0.51
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.06,
+     "leaseV2": -0.99
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.23,
+     "leaseV2": -1.16
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-18",
@@ -2002,7 +3041,23 @@
     "impliedLeasePct": 0.99
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 3.86,
+     "leaseV2": 0.21
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.5,
+     "leaseV2": -0.43
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-19",
@@ -2025,7 +3080,23 @@
     "impliedLeasePct": 0.68
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.66,
+     "leaseV2": -1.58
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.95,
+     "leaseV2": -0.87
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-20",
@@ -2048,7 +3119,23 @@
     "impliedLeasePct": 0.62
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.8,
+     "leaseV2": -1.72
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.02,
+     "leaseV2": -0.94
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-21",
@@ -2071,7 +3158,23 @@
     "impliedLeasePct": 0.23
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.52,
+     "leaseV2": -1.46
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.53,
+     "leaseV2": -1.47
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-22",
@@ -2094,7 +3197,23 @@
     "impliedLeasePct": -2
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.73,
+     "leaseV2": -0.71
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 8.65,
+     "leaseV2": -4.63
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-23",
@@ -2117,7 +3236,23 @@
     "impliedLeasePct": -0.02
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.01,
+     "leaseV2": -0.98
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.79,
+     "leaseV2": -1.76
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-24",
@@ -2140,7 +3275,23 @@
     "impliedLeasePct": 0.37
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.02,
+     "leaseV2": -0.98
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.21,
+     "leaseV2": -1.18
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-25",
@@ -2163,7 +3314,23 @@
     "impliedLeasePct": 1.1
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.58,
+     "leaseV2": -0.55
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.14,
+     "leaseV2": -0.11
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-26",
@@ -2186,7 +3353,23 @@
     "impliedLeasePct": -1.14
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 6.28,
+     "leaseV2": -2.23
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 7.3,
+     "leaseV2": -3.26
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-27",
@@ -2209,7 +3392,23 @@
     "impliedLeasePct": -0.45
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.75,
+     "leaseV2": -1.71
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.31,
+     "leaseV2": -2.26
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-28",
@@ -2232,7 +3431,23 @@
     "impliedLeasePct": 0.38
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.18,
+     "leaseV2": -1.15
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.11,
+     "leaseV2": -1.08
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-29",
@@ -2255,7 +3470,23 @@
     "impliedLeasePct": 0.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.65,
+     "leaseV2": -0.65
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.22,
+     "leaseV2": -1.22
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-30",
@@ -2278,7 +3509,23 @@
     "impliedLeasePct": -0.22
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.93,
+     "leaseV2": -0.95
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.82,
+     "leaseV2": -1.84
+    }
+   ]
+  }
  },
  {
   "date": "2026-10-31",
@@ -2301,7 +3548,23 @@
     "impliedLeasePct": 0.25
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.97,
+     "leaseV2": -1
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.12,
+     "leaseV2": -1.15
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-01",
@@ -2324,7 +3587,23 @@
     "impliedLeasePct": 0.23
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.97,
+     "leaseV2": -1
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.12,
+     "leaseV2": -1.15
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-02",
@@ -2347,7 +3626,23 @@
     "impliedLeasePct": 0.8
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.42,
+     "leaseV2": -0.44
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.34,
+     "leaseV2": -0.35
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-03",
@@ -2370,7 +3665,23 @@
     "impliedLeasePct": -0.04
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5,
+     "leaseV2": -0.97
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.52,
+     "leaseV2": -1.49
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-04",
@@ -2393,7 +3704,23 @@
     "impliedLeasePct": 0.17
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.16,
+     "leaseV2": -0.14
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.21,
+     "leaseV2": -1.19
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-05",
@@ -2416,7 +3743,23 @@
     "impliedLeasePct": -0.43
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.75,
+     "leaseV2": -0.74
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.96,
+     "leaseV2": -1.94
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-06",
@@ -2439,7 +3782,23 @@
     "impliedLeasePct": 0.02
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.05,
+     "leaseV2": -1.05
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.33,
+     "leaseV2": -1.33
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-07",
@@ -2462,7 +3821,23 @@
     "impliedLeasePct": 0.19
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.88,
+     "leaseV2": -0.88
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.07,
+     "leaseV2": -1.07
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-08",
@@ -2485,7 +3860,23 @@
     "impliedLeasePct": 0.17
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.88,
+     "leaseV2": -0.88
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.07,
+     "leaseV2": -1.07
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-09",
@@ -2508,7 +3899,23 @@
     "impliedLeasePct": 0.16
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.98,
+     "leaseV2": -0.95
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.11,
+     "leaseV2": -1.07
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-10",
@@ -2531,7 +3938,23 @@
     "impliedLeasePct": 0.63
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.05,
+     "leaseV2": -0.93
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.57,
+     "leaseV2": -0.45
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-11",
@@ -2554,7 +3977,23 @@
     "impliedLeasePct": -0.08
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.29,
+     "leaseV2": -1.17
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.47,
+     "leaseV2": -1.36
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-12",
@@ -2577,7 +4016,23 @@
     "impliedLeasePct": -0.15
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.93,
+     "leaseV2": -0.81
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.53,
+     "leaseV2": -1.42
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-13",
@@ -2600,7 +4055,23 @@
     "impliedLeasePct": -0.02
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5,
+     "leaseV2": -0.88
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.34,
+     "leaseV2": -1.22
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-14",
@@ -2623,7 +4094,23 @@
     "impliedLeasePct": 0.06
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.9,
+     "leaseV2": -0.78
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.2,
+     "leaseV2": -1.08
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-15",
@@ -2646,7 +4133,23 @@
     "impliedLeasePct": 0.04
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.9,
+     "leaseV2": -0.78
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.2,
+     "leaseV2": -1.08
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-16",
@@ -2669,7 +4172,23 @@
     "impliedLeasePct": -0.03
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 5.46,
+     "leaseV2": -1.32
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.27,
+     "leaseV2": -1.14
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-17",
@@ -2692,7 +4211,23 @@
     "impliedLeasePct": 1.1
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.88,
+     "leaseV2": -0.74
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 3.84,
+     "leaseV2": 0.3
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-18",
@@ -2715,7 +4250,23 @@
     "impliedLeasePct": 0.68
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.67,
+     "leaseV2": -0.52
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.35,
+     "leaseV2": -0.21
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-19",
@@ -2738,7 +4289,23 @@
     "impliedLeasePct": 0.07
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.83,
+     "leaseV2": -0.68
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.09,
+     "leaseV2": -0.94
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-20",
@@ -2761,7 +4328,23 @@
     "impliedLeasePct": 1.09
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.3,
+     "leaseV2": -0.16
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 3.78,
+     "leaseV2": 0.35
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-21",
@@ -2784,7 +4367,23 @@
     "impliedLeasePct": 0.02
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.8,
+     "leaseV2": -0.68
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.06,
+     "leaseV2": -0.94
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-22",
@@ -2807,7 +4406,23 @@
     "impliedLeasePct": 0
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.8,
+     "leaseV2": -0.68
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.06,
+     "leaseV2": -0.94
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-23",
@@ -2830,7 +4445,23 @@
     "impliedLeasePct": 0.13
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.93,
+     "leaseV2": -0.81
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.9,
+     "leaseV2": -0.78
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-24",
@@ -2853,7 +4484,23 @@
     "impliedLeasePct": 0.56
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIZ26.CMX",
+   "anchorInferred": true,
+   "legs": [
+    {
+     "sym": "SIH27.CMX",
+     "annualizedV2": 4.56,
+     "leaseV2": -0.39
+    },
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.39,
+     "leaseV2": -0.22
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-25",
@@ -2877,7 +4524,18 @@
     "impliedLeasePct": 3.08
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 3.26,
+     "leaseV2": 0.9
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-26",
@@ -2901,7 +4559,18 @@
     "impliedLeasePct": 1.9
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.86,
+     "leaseV2": -2.7
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-27",
@@ -2925,7 +4594,18 @@
     "impliedLeasePct": 2.3
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.58,
+     "leaseV2": -1.43
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-28",
@@ -2949,7 +4629,18 @@
     "impliedLeasePct": 2.29
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.58,
+     "leaseV2": -1.43
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-29",
@@ -2973,7 +4664,18 @@
     "impliedLeasePct": 2.28
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.58,
+     "leaseV2": -1.43
+    }
+   ]
+  }
  },
  {
   "date": "2026-11-30",
@@ -2997,7 +4699,18 @@
     "impliedLeasePct": 2.07
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 6.21,
+     "leaseV2": -2.06
+    }
+   ]
+  }
  },
  {
   "date": "2026-12-01",
@@ -3021,7 +4734,18 @@
     "impliedLeasePct": 2.2
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.76,
+     "leaseV2": -1.62
+    }
+   ]
+  }
  },
  {
   "date": "2026-12-02",
@@ -3045,7 +4769,18 @@
     "impliedLeasePct": 2.41
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.28,
+     "leaseV2": -1.07
+    }
+   ]
+  }
  },
  {
   "date": "2026-12-03",
@@ -3069,7 +4804,18 @@
     "impliedLeasePct": 2.17
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 5.99,
+     "leaseV2": -1.78
+    }
+   ]
+  }
  },
  {
   "date": "2026-12-04",
@@ -3093,6 +4839,17 @@
     "impliedLeasePct": 2.5
    }
   ],
-  "slvOunces": null
+  "slvOunces": null,
+  "leaseV2": {
+   "anchor": "SIH27.CMX",
+   "anchorInferred": false,
+   "legs": [
+    {
+     "sym": "SIK27.CMX",
+     "annualizedV2": 4.93,
+     "leaseV2": -0.72
+    }
+   ]
+  }
  }
 ]

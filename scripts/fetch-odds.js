@@ -17,6 +17,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const Lease = require('./lease.js'); // lease v2: carry between known-expiry contracts
 
 const TIMEOUT_MS = 15000;
 const UA = 'Mozilla/5.0 (compatible; Kelly-Catalyst-Logger/1.0; +https://github.com/)';
@@ -222,7 +223,7 @@ async function fetchOilQuote(sym) {
 // shows up anywhere else that's freely observable. Deferred contract tickers
 // live in data/odds-topics.json -> silverCurve and need rolling as they expire
 // (a dead ticker warns in the Actions log, same pattern as Kalshi series).
-const DEFAULT_SILVER_CURVE = ['SIZ26.CMX', 'SIH27.CMX'];
+const DEFAULT_SILVER_CURVE = ['SIH27.CMX', 'SIK27.CMX', 'SIN27.CMX'];
 
 async function fetchFuturesClose(sym) {
   try {
@@ -351,6 +352,10 @@ async function fetchSlvOunces() {
   {
     const today0 = new Date().toISOString().slice(0, 10);
     const row = { date: today0, fetchedAt: new Date().toISOString(), front: silverFront, shortRatePct, curve, slvOunces };
+    // lease v1 (impliedLeasePct per leg) is kept as logged history; every consumer reads leaseV2
+    const lv2 = Lease.leaseV2(row, row.fetchedAt);
+    if (lv2 && lv2.legs.length) row.leaseV2 = lv2;
+    else console.log('⚠ lease v2: no usable pair (need a front-anchored leg >=45d out) — roll silverCurve in data/odds-topics.json');
     const pi = plog.findIndex(r => r.date === today0);
     if (pi >= 0) plog[pi] = row; else plog.push(row);
     fs.writeFileSync(PHYS_FILE, JSON.stringify(plog, null, 1));

@@ -43,6 +43,14 @@ Purpose: structured, falsifiable read of silver's regime — NOT a price oracle.
   UNDER v3 — re-derive before comparing with v4 numbers. The same audit found
   no entry ever edited or removed, and 76 of 132 entries on record before any
   later session closed (the other 56 are mostly the 2026-09-25 reconstruction).
+- LIVE SAMPLE (recorder v2, 2026-09-25..12-03, ohlc-v4 scoring, read
+  2026-12-05): silver fell $64.25 -> $41.03 (Nov 20) -> $46.33. v13 58% on 90
+  directional horizon-calls (16 bull / 22 bear / 11 abstain). Same entries,
+  directional calls only: momentum 90% (101/112), v15 90% (66/73), v14 70%
+  (31/44), always-bullish 10%, fade-v13 42%. One-way crash = a trend regime
+  where momentum and "oil high -> bearish" (v15) look brilliant; momentum was
+  50-55% out of sample in the study. Do NOT read 90% as an edge: few
+  independent windows, one regime. Flip rate 73%.
 - FADE ANALYSIS (2026-09-26, "would the opposite bet have been better?"):
   fading beat following in every population, but NONE of it is an edge.
   Recorder-v2 window: silver rose after bullish calls (+1.6% t+5, +5.2%
@@ -99,6 +107,15 @@ Purpose: structured, falsifiable read of silver's regime — NOT a price oracle.
   shared dates. PROMOTION RULE (fixed): ≥15 independent t+5 windows AND pooled
   t+5/t+10 hit beats BOTH v13 and momentum by ≥10pp on the same dates, else
   v14 is retired. Champion regression-locked (0 diffs over 400 inputs).
+  v14 RETIRED 2026-12-05 under that rule, at 17 independent t+5 windows:
+  v14 43.7% vs v13 45.0% vs momentum 66.2% on 151 shared calls (ohlc-v4
+  scoring). score-tilt.js now applies the rule itself the first run a
+  challenger reaches 15 windows and freezes the verdict in
+  `data/challenger-status.json`; the scoreboard shows it. v14 keeps
+  shadow-logging for reference only.
+- `scripts/lease.js` — implied lease v2 (carry between known-expiry
+  contracts), UMD like engine.js: used by fetch-odds (live rows), auto-tilt
+  (physical-stress flag) and the dashboard panel, so they cannot drift.
 - `scripts/referee-*.js` — PRE-REGISTERED EVALUATION CODE for the three
   pending tests (discriminator falsifier, item-7 Kalshi, flag wiring), frozen
   before any test could run. They print NOT READY until their pre-committed
@@ -327,6 +344,17 @@ Purpose: structured, falsifiable read of silver's regime — NOT a price oracle.
    `flagArtifacts: ['physical-stress']`; when the physical-stress referee
    matures, report its result with and without them. Curve legs now
    SIH27/SIK27/SIN27 so two non-front legs survive each roll.
+   RESULT of the backfill (122 rows with a bill rate): lease v2 ranged
+   -2.70% to +1.28%, sat below zero almost throughout (futures carry ~4-6%/yr
+   vs a ~4% bill), and NEVER crossed 2.0%. Its day-to-day quote noise is about
+   +/-1pp (v1's wrong denominator also smoothed it ~3x). Under the letter of
+   the pre-committed rule the +100bp/10-day test fired twice, 2026-11-05
+   (-2.23 -> -0.74) and 2026-11-17 (-0.88 -> +0.30): both are quote noise in a
+   negative carry, not a squeeze, but they COUNT as 2 of the >=5 events the
+   t+20 test needs. Not redefined after the fact: silver's path since those
+   dates was already visible. A smoothing amendment would need its own
+   pre-registration and would apply to future events only. Roll the legs
+   again when SIH27 is within ~45 days of the anchor's expiry (late Feb 2027).
 10. Verdict hygiene (built 2026-07-21): logBtn warns when a directional call
    merely extrapolates a ≥3% 5-session move (the May failure pattern, 20% hit
    rate). The Fed-channel text in Channel Scope now carries the falsified-as-

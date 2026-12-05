@@ -83,7 +83,8 @@ jobs:
           # (Final bars never change once a later bar exists, so recorded
           # values stay reproducible from fetch-data's own commits.)
           git add data/catalyst-log.json data/catalyst-latest.json data/odds-topics.json data/kalshi-log.json data/tilt-log.json data/physical-log.json
-          git add data/shadow-v14.json data/shadow-v15.json 2>/dev/null || true
+          # one file at a time: a single missing path makes git refuse the whole add
+          for f in data/shadow-v14.json data/shadow-v15.json data/challenger-status.json; do [ -f "$f" ] && git add "$f"; done
           git checkout -- data/ 2>/dev/null || true   # drop the uncommitted price refresh before rebasing
           if git diff --staged --quiet; then
             echo "no changes — skipping commit"
