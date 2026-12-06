@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:41:51.231Z",
+  "generatedAt": "2026-12-06T18:20:08.888Z",
   "tickers": [
     {
       "ticker": "SI=F",
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 44248.88,
-      "changePct": 2.86051060712301,
+      "spot": 46218.65,
+      "changePct": 7.4394185473599865,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 104.945,
-      "changePct": -0.09044260729181623,
+      "spot": 104.898,
+      "changePct": -0.13518746600311254,
       "healthyCount": 2,
       "totalCount": 2
     },
