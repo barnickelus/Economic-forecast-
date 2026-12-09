@@ -1,0 +1,15 @@
+{
+ "countedDays": 2,
+ "eligibleRows": 12,
+ "spikeRows": 2,
+ "awaitingOutcome": 2,
+ "unmatched": 0,
+ "scoredSpikeRows": 0,
+ "independentEvents": 0,
+ "termsWithScoredEvents": 0,
+ "gate": {
+  "events": 30,
+  "terms": 4
+ },
+ "state": "NOT READY"
+}
