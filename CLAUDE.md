@@ -500,21 +500,36 @@ Purpose: structured, falsifiable read of silver's regime — NOT a price oracle.
    paired with a committed price series (final weekday bars only). a(i) =
    |ln(close_i / close_i-1)|. For a row on session D (index i): T = mean a
    over the 20 sessions ending D; M = a(i)/T; V = mean a over sessions
-   i+1..i+5, divided by T. SPIKE = ratio >= 1.5. Independent spike events:
-   per term, chronological, each at least 5 sessions after the previous
-   counted one. CONTROLS for an event: same term's counted non-spike rows
-   with no spike within 5 sessions either side, in the same same-day-move
-   bucket (M < 1, 1 <= M < 2, M >= 2), so the comparison is "big day with a
-   search spike vs equally big day without one"; volatility clustering alone
-   cannot pass it. An event needs >= 3 controls; its score is V minus the
-   mean V of its controls.
-   GATE: >= 30 scored events from >= 4 different terms. Decided ONCE, the
-   first run the gate is met, and frozen in `data/trends-verdict.json`.
-   PASS = mean score >= +0.15 AND score > 0 in >= 60% of events. Anything
-   else = FAIL: search spikes add nothing beyond the day's own move, and the
+   i+1..i+5, divided by T. SPIKE = ratio >= 1.5.
+   CONTROLS for a spike row: every counted non-spike row of the same term
+   whose own-day move is within a caliper (|ln M| difference <= 0.25) and
+   whose past week was in the same state (mean a over the 5 sessions ending
+   D, divided by T, >= 1 or not). So the comparison is "a day this big, in a
+   week this rough, WITH a search spike vs WITHOUT one"; volatility
+   clustering alone cannot pass it. A spike row needs >= 3 controls, else it
+   is unscored ("no comparable day"). Score = V minus the mean V of its
+   controls.
+   GATE: >= 30 INDEPENDENT scored events (per term, at least 5 sessions
+   apart) from >= 4 different terms. Decided ONCE, the first run the gate is
+   met, and frozen in `data/trends-verdict.json`. PASS = mean score over all
+   scored spike rows >= +0.15 AND score > 0 in >= 60% of them. Anything else
+   = FAIL: search spikes add nothing beyond the day's own move, and the
    panel stays descriptive. Before the gate the referee prints counts only,
    never the running score. A PASS licenses a volatility note on the page,
    never a direction call and never any wiring into the tilt.
+   AMENDED 2026-12-09, same day, BEFORE any row was recorded (no real
+   outcome existed; only synthetic logs built on committed prices). The
+   first control rule (three coarse move buckets, controls dropped when
+   within 5 sessions of a spike, only the first spike of a cluster scored)
+   PASSED a synthetic world in which spikes simply fell on big-move days
+   and carried no information: dropping controls near spikes selected calm
+   stretches. The rule above was then checked on six synthetic worlds x 12
+   seeds at a year of data and x 40 seeds at gate-size samples: four
+   no-effect worlds (random spikes; spikes on big days; spikes scaling with
+   the move; spikes after a rough week) 0 passes in every run; a weak real
+   effect passed 33 of 39 at gate size and 12 of 12 at a year; a strong one
+   always. Testing a referee on synthetic worlds before it sees real data is
+   now the house practice for any new pre-registered test.
    KNOWN LIMITS, disclosed up front: for futures (SI, GC, CL) the last six
    hours of search day D overlap the first hours of session D+1 (Globex
    reopens 18:00 Eastern); Google rate-limits the runner after ~10 terms, so

@@ -110,6 +110,13 @@
   </div>
 
   <div class="panel">
+    <h2>Search attention <span class="num">hypothesis-generating · NOT wired into tilt</span></h2>
+    <div class="psub">How hard the public is searching Google for each market, against its own recent normal. 1.0× is a typical weekday; the number is yesterday's searches divided by the median of the 20 weekdays before it, both from the same Google Trends pull (Trends rescales every request, so only a ratio inside one pull means anything). Logged once per day as first seen and never rewritten. The research says attention like this tells you about how MUCH a market moves next, not which way — so nothing here is a buy or sell signal.</div>
+    <div id="trendsBox" style="margin:10px 0"><span class="dim" style="font-size:11px">Loading search-attention log…</span></div>
+    <div class="note"><b>Pre-committed test (stated 2026-12-09, before the first row was recorded):</b> a SPIKE is attention ≥ 1.5×. Hypothesis: after a spike, the paired market's next five sessions are more volatile than after comparable days without one — same market, a same-sized move that day, the same state of the past week — so ordinary volatility clustering cannot pass it. Decided once, at 30 independent spike events from at least 4 markets: PASS needs the post-spike volatility to exceed its controls by 0.15 of normal on average and in at least 60% of events; anything else is a FAIL and this panel stays a description. Until then only counts are shown, never a running score. The first control rule was replaced the same day, before any data, after it passed a synthetic world with no effect in it.</div>
+  </div>
+
+  <div class="panel">
     <h2>Reasoning log <span class="num">self-scoring</span></h2>
     <div class="psub">Each analysis logs the verdict + silver price + timestamp. The engine improves interpretation; the log does the validating. Over weeks it shows whether the curve-regime read actually led price.</div>
     <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" id="logBtn">+ Log verdict</button><button class="btn ghost" id="syncBtn">⬆ Commit log to repo</button><button class="btn ghost" id="expBtn">⬇ CSV</button><button class="btn ghost" id="clrBtn" style="color:var(--bear);border-color:var(--bear)">✕ Clear</button></div>
@@ -512,6 +519,7 @@ async function restore(){
   physicalLayer();       // display-only, reads committed files — fire and forget
   studyPanel();          // pre-registered backtest ledger — display-only
   scoreboard();          // every forecaster on the same dates — display-only
+  trendsPanel();         // search attention — display-only
 }
 // ---- CONTRADICTION LEDGER ----------------------------------------------------
 // Flags fire when two instruments disagree. They are LOGGED WITH EVERY VERDICT
@@ -617,6 +625,27 @@ function renderFlags(flags){
     return;
   }
   el.innerHTML='<div class="falsify" style="margin-top:8px"><b class="warn">CONTRADICTION LEDGER: '+flags.length+' active flag'+(flags.length===1?'':'s')+'</b> <span class="dim" style="font-size:10px">logged with the verdict · wired into nothing until each passes its pre-committed test</span><br>'+flags.map(f=>'• <b>'+f.id+'</b> — '+f.note).join('<br>')+'</div>';
+}
+// ---- SEARCH ATTENTION (display-only) — Google Trends, first-seen rows logged by
+// scripts/fetch-trends.js; one pre-registered volatility test (CLAUDE.md item 16).
+async function trendsPanel(){
+  const box=$('trendsBox'); if(!box)return;
+  const get=async f=>{try{const r=await fetch('data/'+f,{cache:'no-cache'});return r.ok?await r.json():null;}catch(e){return null;}};
+  const [la,st,vd]=await Promise.all([get('trends-latest.json'),get('trends-status.json'),get('trends-verdict.json')]);
+  if(!la||!Array.isArray(la.rows)||!la.rows.length){box.innerHTML='<span class="dim" style="font-size:11px">No search-attention rows yet — the first fetch-trends run is pending (it only records on main, three times a day).</span>';return;}
+  const read=r=>r.thin||r.ratio==null?'<span class="dim">too few searches to rate</span>':r.ratio>=1.5?'<b class="warn">SPIKE</b>':'<span class="dim">normal range</span>';
+  const peak=r=>{const v=(r.recent||[]).filter(x=>x!=null);return v.length>1?Math.max(...v).toFixed(2)+'×':'—';};
+  const row=r=>'<tr><td class="ctitle">“'+r.term+'”</td><td class="dim">'+(r.asset||'—')+'</td><td class="dim">'+r.date+'</td><td class="'+(r.ratio!=null&&r.ratio>=1.5?'warn':'purp')+'">'+(r.ratio!=null?r.ratio.toFixed(2)+'×':'—')+'</td><td class="dim">'+peak(r)+'</td><td>'+read(r)+'</td></tr>';
+  const test=la.rows.filter(r=>r.role==='test'),ctx=la.rows.filter(r=>r.role!=='test');
+  const head='<thead><tr><th>search term</th><th>market</th><th>day</th><th>attention</th><th>highest logged, last 20 days</th><th>read</th></tr></thead>';
+  let prog;
+  if(vd&&vd.verdict)prog='<b class="'+(vd.verdict==='PASS'?'bull':'bear')+'">TEST '+vd.verdict+'</b> (decided '+vd.decidedOn+'): post-spike volatility vs controls '+(vd.meanScore>=0?'+':'')+vd.meanScore+' of normal, higher in '+vd.positiveSharePct+'% of '+vd.events+' scored spikes. '+(vd.verdict==='PASS'?'A spike is a volatility warning for the next week, not a direction call.':'Search spikes added nothing beyond the day’s own move.');
+  else if(st)prog='<b class="dim">TEST NOT READY</b> — '+st.independentEvents+' of '+st.gate.events+' independent spike events, from '+st.termsWithScoredEvents+' of '+st.gate.terms+' markets · '+st.countedDays+' counted day'+(st.countedDays===1?'':'s')+', '+st.spikeRows+' spike'+(st.spikeRows===1?'':'s')+' with a final price bar so far ('+st.awaitingOutcome+' still waiting for their five sessions). Spikes are rare by design, so this clock runs for months.';
+  else prog='<b class="dim">TEST NOT READY</b> — no counted rows yet.';
+  box.innerHTML='<div style="font-size:11px;margin-bottom:6px" class="dim">Google Trends · US · '+la.logDays+' logged day'+(la.logDays===1?'':'s')+' ('+la.logRows+' rows) · last pull '+String(la.fetchedAt).slice(0,16).replace('T',' ')+'Z'+(la.failed&&la.failed.length?' · rate-limited this pull, filled by a later run: '+la.failed.join(', '):'')+'</div>'
+    +'<table style="font-size:11px">'+head+'<tbody>'+test.map(row).join('')+'</tbody></table>'
+    +(ctx.length?'<div class="dim" style="font-size:10px;margin:8px 0 2px">Context terms — logged only, not part of the test</div><table style="font-size:11px">'+head+'<tbody>'+ctx.map(row).join('')+'</tbody></table>':'')
+    +'<div class="read" style="margin-top:8px">'+prog+'</div>';
 }
 // ---- FORECASTER SCOREBOARD (display-only) ------------------------------------
 // Every forecaster the project tracks, scored on the SAME recorder-v2 dates and
