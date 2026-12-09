@@ -67,14 +67,14 @@ async function get(url) {
 const parse = t => JSON.parse(t.slice(t.indexOf('{')));
 
 async function withRetry(label, fn) {
-  let wait = 4000;
+  let wait = 10000;
   for (let attempt = 1; attempt <= 4; attempt++) {
     try {
       const r = await fn();
       if (r.status === 200) return r;
       console.log('  · ' + label + ': HTTP ' + r.status + (attempt < 4 ? ' — retry in ' + wait / 1000 + 's' : ' — giving up'));
     } catch (e) { console.log('  · ' + label + ': ' + e.message + (attempt < 4 ? ' — retry in ' + wait / 1000 + 's' : ' — giving up')); }
-    if (attempt < 4) { await sleep(wait + Math.random() * 1500); wait *= 2.5; }
+    if (attempt < 4) { await sleep(wait + Math.random() * 3000); wait *= 2.7; }
   }
   return null;
 }
@@ -91,9 +91,12 @@ async function fetchTerm(term, geo, window) {
   const ml = await withRetry('series "' + term + '"', () => get(HOST + '/trends/api/widgetdata/multiline?hl=en-US&tz=' + TZ_MIN + '&req=' + encodeURIComponent(JSON.stringify(widget.request)) + '&token=' + encodeURIComponent(widget.token)));
   if (!ml) return null;
   try {
-    return (parse(ml.text).default.timelineData || []).filter(p => !p.hasData || p.hasData[0] !== false).map(p => ({
-      date: new Date(+p.time * 1000).toISOString().slice(0, 10), v: p.value[0], partial: !!p.isPartial,
-    }));
+    // A day Google has too little data for comes back hasData:false. Keep it as a
+    // zero: dropping it would make "the 20 weekdays before D" skip dates.
+    return (parse(ml.text).default.timelineData || []).map(p => {
+      const nodata = !!(p.hasData && p.hasData[0] === false);
+      return { date: new Date(+p.time * 1000).toISOString().slice(0, 10), v: nodata ? 0 : p.value[0], nodata, partial: !!p.isPartial };
+    });
   } catch (e) { console.log('  · series "' + term + '": unreadable response'); return null; }
 }
 
@@ -109,12 +112,28 @@ async function fetchTerm(term, geo, window) {
   try { const r = await get(HOST + '/trends/explore?geo=' + cfg.geo + '&hl=en-US'); console.log('session: HTTP ' + r.status + (cookie ? ' · cookie set' : ' · no cookie')); }
   catch (e) { console.log('session: ' + e.message); }
 
-  let added = 0, failed = [];
+  // newest complete US weekday: what a successful pull would add today
+  let newestDay = today;
+  do { newestDay = new Date(Date.parse(newestDay + 'T12:00:00Z') - 86400000).toISOString().slice(0, 10); } while (!isWeekday(newestDay));
+
+  let added = 0, failed = [], skipped = 0, streak = 0;
   const latest = [];
+  const pushLatest = (t, fallback) => {
+    // the panel shows the FIRST-SEEN row for the newest logged day, never a re-pull
+    const logged = log.filter(r => r.term === t.term).sort((a, b) => a.date < b.date ? -1 : 1);
+    const show = logged.length ? logged[logged.length - 1] : fallback;
+    if (show) latest.push({ term: t.term, asset: t.asset || null, role: t.role, date: show.date, v: show.v, med20: show.med20, ratio: show.ratio, thin: !!show.thin,
+      recent: logged.slice(-20).map(r => r.ratio) });
+  };
   for (const t of cfg.terms) {
-    await sleep(2500 + Math.random() * 2000);
+    // Google rate-limits this runner after roughly ten terms. A later run the same
+    // day only fetches what is still missing, so the limit costs time, not data.
+    if (!PROBE && have.has(t.term + '|' + newestDay)) { skipped++; pushLatest(t, null); continue; }
+    if (streak >= 2) { failed.push(t.term); pushLatest(t, null); continue; }   // rate-limited: leave the rest for the next run
+    await sleep(6000 + Math.random() * 3000);
     const series = await fetchTerm(t.term, cfg.geo, cfg.window);
-    if (!series || !series.length) { failed.push(t.term); continue; }
+    if (!series || !series.length) { failed.push(t.term); streak++; pushLatest(t, null); continue; }
+    streak = 0;
     // complete US weekdays only: not flagged partial, and strictly before today (Eastern)
     const wk = series.filter(p => !p.partial && p.date < today && isWeekday(p.date));
     if (PROBE) {
@@ -134,18 +153,14 @@ async function fetchTerm(term, geo, window) {
       if (have.has(t.term + '|' + D)) continue;   // FIRST-SEEN ONLY
       if (!PROBE) { log.push(row); have.add(t.term + '|' + D); added++; }
     }
-    // the panel shows the FIRST-SEEN row for the newest logged day, not a re-pull
-    const logged = log.filter(r => r.term === t.term).sort((a, b) => a.date < b.date ? -1 : 1);
-    const show = logged.length ? logged[logged.length - 1] : newest;
-    if (show) latest.push({ term: t.term, asset: t.asset || null, role: t.role, date: show.date, v: show.v, med20: show.med20, ratio: show.ratio, thin: !!show.thin,
-      recent: logged.slice(-20).map(r => r.ratio) });
+    pushLatest(t, newest);
   }
-  console.log((PROBE ? 'PROBE: ' : '✓ trends: ') + (cfg.terms.length - failed.length) + '/' + cfg.terms.length + ' terms fetched' + (failed.length ? ' · failed: ' + failed.join(', ') : '') + (PROBE ? '' : ' · +' + added + ' first-seen rows (' + log.length + ' total)'));
+  console.log((PROBE ? 'PROBE: ' : '✓ trends: ') + (cfg.terms.length - failed.length - skipped) + ' fetched of ' + (cfg.terms.length - skipped) + ' needed (' + cfg.terms.length + ' terms)' + (failed.length ? ' · failed: ' + failed.join(', ') : '') + (skipped ? ' · ' + skipped + ' already logged for ' + newestDay : '') + (PROBE ? '' : ' · +' + added + ' first-seen rows (' + log.length + ' total)'));
   if (PROBE) return;
   if (added) {
     log.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : a.term < b.term ? -1 : 1);
     fs.writeFileSync(LOG_FILE, '[\n' + log.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');   // one row per line: readable diffs
   }
   if (latest.length) fs.writeFileSync(LATEST_FILE, JSON.stringify({ fetchedAt: pulledAt, geo: cfg.geo, window: cfg.window, failed, rows: latest, logRows: log.length, logDays: new Set(log.map(r => r.date)).size }, null, 1));
-  if (failed.length === cfg.terms.length) console.log('⚠ every term failed — Google is refusing this runner (rate limit). An honest gap; nothing was logged.');
+  if (failed.length && failed.length === cfg.terms.length - skipped) console.log('⚠ every term failed — Google is refusing this runner (rate limit). An honest gap; nothing was logged.');
 })().catch(e => { console.log('trends: unexpected error — ' + e.message + ' (nothing written)'); });

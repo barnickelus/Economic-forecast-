@@ -1,15 +1,17 @@
 name: Log Search Attention
 
 # Daily Google Trends pull for the fixed term list in data/trends-terms.json.
-# Rows are first-seen-only (scripts/fetch-trends.js). Two runs a day so one
-# rate-limited run does not lose the day; the second only fills what failed.
+# Rows are first-seen-only (scripts/fetch-trends.js). Google rate-limits the
+# runner after ~10 terms, so three runs a day: each later run fetches only the
+# terms still missing for the newest complete weekday.
 # Owns data/trends-*.json and nothing else (two workflows must never commit
 # the same file).
 
 on:
   schedule:
-    - cron: '17 9 * * *'
+    - cron: '17 11 * * *'
     - cron: '47 15 * * *'
+    - cron: '17 20 * * *'
   workflow_dispatch: {}
   push:
     paths:
