@@ -1,0 +1,64 @@
+name: Log Search Attention
+
+# Daily Google Trends pull for the fixed term list in data/trends-terms.json.
+# Rows are first-seen-only (scripts/fetch-trends.js). Two runs a day so one
+# rate-limited run does not lose the day; the second only fills what failed.
+# Owns data/trends-*.json and nothing else (two workflows must never commit
+# the same file).
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+    - cron: '47 15 * * *'
+  workflow_dispatch: {}
+  push:
+    paths:
+      - 'scripts/fetch-trends.js'
+      - 'scripts/referee-trends.js'
+      - '.github/workflows/fetch-trends.yml'
+      - 'data/trends-terms.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-trends-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  log-trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Only main records. On any other branch the logger runs in probe mode:
+      # it prints what Google returned and writes nothing.
+      - name: Fetch and log search attention
+        env:
+          TRENDS_PROBE: ${{ github.ref_name != 'main' && '1' || '0' }}
+        run: node scripts/fetch-trends.js
+
+      - name: Pre-registered referee (print-only until its gate)
+        run: if [ -f scripts/referee-trends.js ]; then node scripts/referee-trends.js; fi
+
+      - name: Commit log if changed
+        if: github.ref_name == 'main'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # one file at a time: a single missing path makes git refuse the whole add
+          for f in data/trends-log.json data/trends-latest.json data/trends-status.json data/trends-verdict.json; do [ -f "$f" ] && git add "$f"; done
+          if git diff --staged --quiet; then
+            echo "no changes — skipping commit"
+          else
+            git commit -m "trends: $(date -u +%Y-%m-%d) search attention"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi

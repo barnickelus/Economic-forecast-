@@ -1,0 +1,24 @@
+{
+  "note": "FIXED LIST for the search-attention test (CLAUDE.md item 16). Terms may be ADDED (a new term counts from its first logged day) but never edited or removed. role 'test' = paired with a committed price series and counted by scripts/referee-trends.js; role 'context' = logged only.",
+  "geo": "US",
+  "window": "today 3-m",
+  "terms": [
+    { "term": "qqq stock", "role": "test", "asset": "QQQ", "file": "QQQ.json" },
+    { "term": "spy stock", "role": "test", "asset": "SPY", "file": "SPY.json" },
+    { "term": "nvda stock", "role": "test", "asset": "NVDA", "file": "NVDA.json" },
+    { "term": "tsla stock", "role": "test", "asset": "TSLA", "file": "TSLA.json" },
+    { "term": "aapl stock", "role": "test", "asset": "AAPL", "file": "AAPL.json" },
+    { "term": "silver price", "role": "test", "asset": "SI=F", "file": "SI_F.json" },
+    { "term": "gold price", "role": "test", "asset": "GC=F", "file": "GC_F.json" },
+    { "term": "oil price", "role": "test", "asset": "CL=F", "file": "CL_F.json" },
+    { "term": "bitcoin price", "role": "test", "asset": "BTC-USD", "file": "BTC-USD.json" },
+    { "term": "xle stock", "role": "context", "asset": "XLE" },
+    { "term": "xlk stock", "role": "context", "asset": "XLK" },
+    { "term": "xlf stock", "role": "context", "asset": "XLF" },
+    { "term": "smh stock", "role": "context", "asset": "SMH" },
+    { "term": "gdx stock", "role": "context", "asset": "GDX" },
+    { "term": "slv stock", "role": "context", "asset": "SLV" },
+    { "term": "recession", "role": "context" },
+    { "term": "stock market crash", "role": "context" }
+  ]
+}
