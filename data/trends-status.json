@@ -1,8 +1,8 @@
 {
  "countedDays": 3,
- "eligibleRows": 18,
- "spikeRows": 3,
- "awaitingOutcome": 3,
+ "eligibleRows": 22,
+ "spikeRows": 4,
+ "awaitingOutcome": 4,
  "unmatched": 0,
  "scoredSpikeRows": 0,
  "independentEvents": 0,
