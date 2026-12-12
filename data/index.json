@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:54:50.516Z",
+  "generatedAt": "2026-12-12T23:26:28.989Z",
   "tickers": [
     {
       "ticker": "SI=F",
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 47462.26,
-      "changePct": 1.1331976160864434,
+      "spot": 47492.43,
+      "changePct": 1.1974842423886287,
       "healthyCount": 2,
       "totalCount": 2
     },

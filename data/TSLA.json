@@ -6,7 +6,7 @@
     "sectorETF": "XLY",
     "typicalVolAnnual": 0.55
   },
-  "fetchedAt": "2026-12-12T07:54:51.681Z",
+  "fetchedAt": "2026-12-12T23:26:29.929Z",
   "sources": {
     "asset": "yahoo:TSLA",
     "sector": "yahoo:XLY"
@@ -11455,7 +11455,7 @@
     "source": "TSLA"
   },
   "macro": {
-    "fetchedAt": "2026-12-12T07:54:50.135Z",
+    "fetchedAt": "2026-12-12T23:26:28.579Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
