@@ -1,5 +1,5 @@
 {
- "audited_commit": "d937a80a96a653d3d358e7b6cf42bd62b12654dd",
+ "audited_commit": "2e59b1f9f5127c0c83a5f5e3ace35cb98eb3b6d0",
  "entries": 154,
  "immutability": {
   "core_field_changes": [],
@@ -22,14 +22,14 @@
    "examples": [],
    "hit_flag_differs": 0,
    "horizon_scores": 349,
-   "not_yet_verifiable": 3
+   "not_yet_verifiable": 0
   },
   "data/shadow-v15.json": {
    "differs_from_final_close": 0,
    "examples": [],
    "hit_flag_differs": 0,
    "horizon_scores": 271,
-   "not_yet_verifiable": 3
+   "not_yet_verifiable": 0
   }
  },
  "precommitment": {
@@ -51,7 +51,7 @@
  "price_path": "data/SI_F.json",
  "price_stability": {
   "changed": [],
-  "final_bars_checked": 137
+  "final_bars_checked": 138
  },
  "primary_entries": 108,
  "reproduction": {
@@ -63,7 +63,7 @@
   "median_abs_pct_difference": null,
   "mismatches": [],
   "mismatches_listed": "0 of 0",
-  "not_yet_verifiable": 3,
+  "not_yet_verifiable": 0,
   "primary_differs": 0,
   "primary_hit_flag_differs": 0,
   "recorded_before_outcome_close": 0
@@ -72,28 +72,28 @@
   "all_primary": {
    "by_horizon": {
     "t+10": {
-     "always_bullish_rate": 0.329,
-     "brier": 0.2578,
-     "calls": 79,
+     "always_bullish_rate": 0.338,
+     "brier": 0.2566,
+     "calls": 80,
      "engine_hits": 39,
-     "engine_rate": 0.494,
+     "engine_rate": 0.487,
      "independent_calls_each": [
-      6,
       10,
       6,
       6,
       9,
       9,
-      7,
       8,
       8,
-      10
+      8,
+      10,
+      6
      ],
      "independent_rate_max": 0.833,
      "independent_rate_min": 0.3,
      "independent_subsamples": 10,
-     "momentum_calls": 79,
-     "momentum_rate": 0.633
+     "momentum_calls": 80,
+     "momentum_rate": 0.625
     },
     "t+20": {
      "always_bullish_rate": 0.25,
@@ -102,7 +102,6 @@
      "engine_hits": 37,
      "engine_rate": 0.514,
      "independent_calls_each": [
-      3,
       5,
       3,
       3,
@@ -121,7 +120,8 @@
       3,
       3,
       4,
-      6
+      6,
+      3
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
@@ -130,23 +130,23 @@
      "momentum_rate": 0.597
     },
     "t+5": {
-     "always_bullish_rate": 0.451,
-     "brier": 0.2641,
-     "calls": 82,
+     "always_bullish_rate": 0.446,
+     "brier": 0.2628,
+     "calls": 83,
      "engine_hits": 34,
-     "engine_rate": 0.415,
+     "engine_rate": 0.41,
      "independent_calls_each": [
-      15,
-      18,
+      19,
       14,
       15,
-      20
+      20,
+      15
      ],
      "independent_rate_max": 0.786,
      "independent_rate_min": 0.2,
      "independent_subsamples": 5,
-     "momentum_calls": 82,
-     "momentum_rate": 0.537
+     "momentum_calls": 83,
+     "momentum_rate": 0.542
     }
    },
    "entries": 108
@@ -160,7 +160,6 @@
      "engine_hits": 16,
      "engine_rate": 0.41,
      "independent_calls_each": [
-      4,
       6,
       3,
       3,
@@ -169,7 +168,8 @@
       2,
       3,
       4,
-      6
+      6,
+      4
      ],
      "independent_rate_max": 0.667,
      "independent_rate_min": 0.25,
@@ -184,7 +184,6 @@
      "engine_hits": 18,
      "engine_rate": 0.462,
      "independent_calls_each": [
-      2,
       4,
       2,
       1,
@@ -203,7 +202,8 @@
       1,
       1,
       2,
-      4
+      4,
+      2
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
@@ -219,10 +219,10 @@
      "engine_rate": 0.308,
      "independent_calls_each": [
       8,
-      8,
       6,
       7,
-      10
+      10,
+      8
      ],
      "independent_rate_max": 0.571,
      "independent_rate_min": 0.0,
@@ -236,28 +236,28 @@
   "on_record_first": {
    "by_horizon": {
     "t+10": {
-     "always_bullish_rate": 0.275,
-     "brier": 0.2717,
-     "calls": 40,
+     "always_bullish_rate": 0.293,
+     "brier": 0.269,
+     "calls": 41,
      "engine_hits": 23,
-     "engine_rate": 0.575,
+     "engine_rate": 0.561,
      "independent_calls_each": [
-      2,
       4,
       3,
       3,
       5,
       5,
-      5,
+      6,
       5,
       4,
-      4
+      4,
+      2
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.2,
      "independent_subsamples": 10,
-     "momentum_calls": 40,
-     "momentum_rate": 0.75
+     "momentum_calls": 41,
+     "momentum_rate": 0.732
     },
     "t+20": {
      "always_bullish_rate": 0.212,
@@ -268,7 +268,6 @@
      "independent_calls_each": [
       1,
       1,
-      1,
       2,
       2,
       2,
@@ -284,7 +283,8 @@
       2,
       2,
       2,
-      2
+      2,
+      1
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
@@ -293,23 +293,23 @@
      "momentum_rate": 0.818
     },
     "t+5": {
-     "always_bullish_rate": 0.326,
-     "brier": 0.2595,
-     "calls": 43,
+     "always_bullish_rate": 0.318,
+     "brier": 0.2572,
+     "calls": 44,
      "engine_hits": 22,
-     "engine_rate": 0.512,
+     "engine_rate": 0.5,
      "independent_calls_each": [
-      7,
+      11,
+      8,
+      8,
       10,
-      8,
-      8,
-      10
+      7
      ],
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.286,
      "independent_subsamples": 5,
-     "momentum_calls": 43,
-     "momentum_rate": 0.651
+     "momentum_calls": 44,
+     "momentum_rate": 0.659
     }
    },
    "entries": 60,
