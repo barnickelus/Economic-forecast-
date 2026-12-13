@@ -6,7 +6,7 @@
     "sectorETF": "UUP",
     "typicalVolAnnual": 0.08
   },
-  "fetchedAt": "2026-12-12T23:26:31.021Z",
+  "fetchedAt": "2026-12-13T10:06:15.745Z",
   "sources": {
     "asset": "yahoo:DX-Y.NYB",
     "sector": "yahoo:UUP"
@@ -11473,7 +11473,7 @@
     "source": "DX-Y.NYB"
   },
   "macro": {
-    "fetchedAt": "2026-12-12T23:26:28.579Z",
+    "fetchedAt": "2026-12-13T10:06:13.998Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
