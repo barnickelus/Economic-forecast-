@@ -1,11 +1,11 @@
 {
- "audited_commit": "09a42e3ca73984d3f269b4d13aa9daa48ee10d21",
- "entries": 154,
+ "audited_commit": "3ecba467d4bb6cacf71ada9359dca6c972d3cb69",
+ "entries": 155,
  "immutability": {
   "core_field_changes": [],
   "entries_removed_from_history": [],
   "entries_with_any_commitment_change": 48,
-  "entries_with_claimed_record_time": 102,
+  "entries_with_claimed_record_time": 103,
   "entries_with_core_field_changes": 0,
   "max_seconds_between_claimed_record_time_and_commit": 206,
   "other_field_changes": {
@@ -14,32 +14,32 @@
   }
  },
  "integrity_failures": [],
- "last_price_date": "2026-12-11",
+ "last_price_date": "2026-12-14",
  "log_path": "data/tilt-log.json",
  "other_logs": {
   "data/shadow-v14.json": {
    "differs_from_final_close": 0,
    "examples": [],
    "hit_flag_differs": 0,
-   "horizon_scores": 349,
+   "horizon_scores": 352,
    "not_yet_verifiable": 0
   },
   "data/shadow-v15.json": {
    "differs_from_final_close": 0,
    "examples": [],
    "hit_flag_differs": 0,
-   "horizon_scores": 271,
+   "horizon_scores": 274,
    "not_yet_verifiable": 0
   }
  },
  "precommitment": {
   "first_authors": {
    "Claude": 48,
-   "github-actions[bot]": 106
+   "github-actions[bot]": 107
   },
-  "on_record_before_any_later_close": 98,
+  "on_record_before_any_later_close": 99,
   "sessions_closed_before_first_commit": {
-   "0": 98,
+   "0": 99,
    "1": 3,
    "2": 1,
    "3": 2,
@@ -47,18 +47,18 @@
    "5+": 49
   }
  },
- "price_bars": 1257,
+ "price_bars": 1258,
  "price_path": "data/SI_F.json",
  "price_stability": {
   "changed": [],
-  "final_bars_checked": 138
+  "final_bars_checked": 139
  },
- "primary_entries": 108,
+ "primary_entries": 109,
  "reproduction": {
   "differs_from_final_close": 0,
   "final_but_unscored": 0,
   "hit_flag_differs": 0,
-  "horizon_scores": 427,
+  "horizon_scores": 430,
   "max_abs_pct_difference": null,
   "median_abs_pct_difference": null,
   "mismatches": [],
@@ -96,11 +96,11 @@
      "momentum_rate": 0.625
     },
     "t+20": {
-     "always_bullish_rate": 0.25,
-     "brier": 0.2639,
-     "calls": 72,
-     "engine_hits": 37,
-     "engine_rate": 0.514,
+     "always_bullish_rate": 0.247,
+     "brier": 0.262,
+     "calls": 73,
+     "engine_hits": 38,
+     "engine_rate": 0.521,
      "independent_calls_each": [
       5,
       3,
@@ -118,7 +118,7 @@
       5,
       4,
       3,
-      3,
+      4,
       4,
       6,
       3
@@ -126,30 +126,30 @@
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
      "independent_subsamples": 20,
-     "momentum_calls": 72,
-     "momentum_rate": 0.597
+     "momentum_calls": 73,
+     "momentum_rate": 0.603
     },
     "t+5": {
-     "always_bullish_rate": 0.446,
-     "brier": 0.2628,
-     "calls": 83,
+     "always_bullish_rate": 0.44,
+     "brier": 0.2616,
+     "calls": 84,
      "engine_hits": 34,
-     "engine_rate": 0.41,
+     "engine_rate": 0.405,
      "independent_calls_each": [
       19,
-      14,
+      15,
       15,
       20,
       15
      ],
-     "independent_rate_max": 0.786,
+     "independent_rate_max": 0.733,
      "independent_rate_min": 0.2,
      "independent_subsamples": 5,
-     "momentum_calls": 83,
-     "momentum_rate": 0.542
+     "momentum_calls": 84,
+     "momentum_rate": 0.548
     }
    },
-   "entries": 108
+   "entries": 109
   },
   "committed_late": {
    "by_horizon": {
@@ -260,11 +260,11 @@
      "momentum_rate": 0.732
     },
     "t+20": {
-     "always_bullish_rate": 0.212,
-     "brier": 0.2758,
-     "calls": 33,
-     "engine_hits": 19,
-     "engine_rate": 0.576,
+     "always_bullish_rate": 0.206,
+     "brier": 0.2715,
+     "calls": 34,
+     "engine_hits": 20,
+     "engine_rate": 0.588,
      "independent_calls_each": [
       1,
       1,
@@ -281,7 +281,7 @@
       2,
       2,
       2,
-      2,
+      3,
       2,
       2,
       1
@@ -289,32 +289,32 @@
      "independent_rate_max": 1.0,
      "independent_rate_min": 0.0,
      "independent_subsamples": 19,
-     "momentum_calls": 33,
-     "momentum_rate": 0.818
+     "momentum_calls": 34,
+     "momentum_rate": 0.824
     },
     "t+5": {
-     "always_bullish_rate": 0.318,
-     "brier": 0.2572,
-     "calls": 44,
+     "always_bullish_rate": 0.311,
+     "brier": 0.2551,
+     "calls": 45,
      "engine_hits": 22,
-     "engine_rate": 0.5,
+     "engine_rate": 0.489,
      "independent_calls_each": [
       11,
-      8,
+      9,
       8,
       10,
       7
      ],
-     "independent_rate_max": 1.0,
+     "independent_rate_max": 0.889,
      "independent_rate_min": 0.286,
      "independent_subsamples": 5,
-     "momentum_calls": 44,
-     "momentum_rate": 0.659
+     "momentum_calls": 45,
+     "momentum_rate": 0.667
     }
    },
-   "entries": 60,
+   "entries": 61,
    "first": "2026-07-20 00:50",
-   "last": "2026-12-10 21:00"
+   "last": "2026-12-11 21:00"
   }
  },
  "schema": "synapse-forward-log-audit:0"
