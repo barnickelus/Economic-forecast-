@@ -5324,13 +5324,13 @@
  },
  {
   "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T10:45:15.029Z",
-  "front": 42.95,
+  "fetchedAt": "2026-12-15T15:22:22.668Z",
+  "front": 43.02,
   "shortRatePct": 4.263,
   "curve": [
    {
     "sym": "SIH27.CMX",
-    "price": 42.95,
+    "price": 43.02,
     "spreadPct": 0,
     "annualizedPct": null,
     "impliedLeasePct": null,
@@ -5338,17 +5338,17 @@
    },
    {
     "sym": "SIK27.CMX",
-    "price": 43.405,
-    "spreadPct": 1.06,
-    "annualizedPct": 2.4,
-    "impliedLeasePct": 1.86
+    "price": 43.38,
+    "spreadPct": 0.84,
+    "annualizedPct": 1.9,
+    "impliedLeasePct": 2.36
    },
    {
     "sym": "SIN27.CMX",
-    "price": 43.755,
-    "spreadPct": 1.87,
-    "annualizedPct": 3.06,
-    "impliedLeasePct": 1.2
+    "price": 43.49,
+    "spreadPct": 1.09,
+    "annualizedPct": 1.79,
+    "impliedLeasePct": 2.47
    }
   ],
   "slvOunces": null,
@@ -5358,13 +5358,13 @@
    "legs": [
     {
      "sym": "SIK27.CMX",
-     "annualizedV2": 6.52,
-     "leaseV2": -2.26
+     "annualizedV2": 5.16,
+     "leaseV2": -0.9
     },
     {
      "sym": "SIN27.CMX",
-     "annualizedV2": 5.61,
-     "leaseV2": -1.34
+     "annualizedV2": 3.28,
+     "leaseV2": 0.98
     }
    ]
   }
