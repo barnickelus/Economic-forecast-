@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T17:38:47.443Z",
+  "generatedAt": "2026-12-16T23:36:51.055Z",
   "tickers": [
     {
       "ticker": "SI=F",
       "filename": "SI_F.json",
       "name": "Silver",
       "assetClass": "commodity",
-      "spot": 41.885,
-      "changePct": -2.4523725652742123,
+      "spot": 42.83,
+      "changePct": -0.25152481725425524,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -16,8 +16,8 @@
       "filename": "GC_F.json",
       "name": "Gold",
       "assetClass": "commodity",
-      "spot": 3643.9,
-      "changePct": -2.519999336435972,
+      "spot": 3689.5,
+      "changePct": -1.3001283108154797,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -26,8 +26,8 @@
       "filename": "AAPL.json",
       "name": "Apple",
       "assetClass": "equity",
-      "spot": 324.89,
-      "changePct": -0.8514382135444521,
+      "spot": 326.57,
+      "changePct": -0.33874288958481663,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -36,8 +36,8 @@
       "filename": "NVDA.json",
       "name": "Nvidia",
       "assetClass": "equity",
-      "spot": 119.905,
-      "changePct": 0.5745669957080346,
+      "spot": 123.28,
+      "changePct": 3.4054678222833616,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -46,8 +46,8 @@
       "filename": "TSLA.json",
       "name": "Tesla",
       "assetClass": "equity",
-      "spot": 361.52,
-      "changePct": -1.27259620104566,
+      "spot": 363.56,
+      "changePct": -0.7154931258357992,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -56,8 +56,8 @@
       "filename": "SPY.json",
       "name": "S&P 500 ETF",
       "assetClass": "index",
-      "spot": 692.63,
-      "changePct": 0.5896267093535437,
+      "spot": 696.15,
+      "changePct": 1.1008310840080093,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -66,8 +66,8 @@
       "filename": "QQQ.json",
       "name": "Nasdaq 100",
       "assetClass": "index",
-      "spot": 633.025,
-      "changePct": 1.0366575262823357,
+      "spot": 638.94,
+      "changePct": 1.9807463525814042,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 42812.15,
-      "changePct": -3.2152458427914823,
+      "spot": 43865.59,
+      "changePct": -0.833750603253892,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -86,8 +86,8 @@
       "filename": "CL_F.json",
       "name": "Crude Oil",
       "assetClass": "commodity",
-      "spot": 78.12,
-      "changePct": 2.6813855413350174,
+      "spot": 78.74,
+      "changePct": 3.4963171726154414,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -96,8 +96,8 @@
       "filename": "_TNX.json",
       "name": "10Y Treasury Yield",
       "assetClass": "macro",
-      "spot": 4.891,
-      "changePct": 1.074597489446074,
+      "spot": 4.895,
+      "changePct": 1.1572591925656284,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 106.574,
-      "changePct": 0.8077930093039335,
+      "spot": 106.586,
+      "changePct": 0.8191437469708287,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -116,8 +116,8 @@
       "filename": "HG_F.json",
       "name": "Copper",
       "assetClass": "commodity",
-      "spot": 5.2895,
-      "changePct": 0.8772721514653423,
+      "spot": 5.346,
+      "changePct": 1.954796657856829,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -136,8 +136,8 @@
       "filename": "BZ_F.json",
       "name": "BZ=F",
       "assetClass": "equity",
-      "spot": 84.42,
-      "changePct": 1.5029480083858233,
+      "spot": 84.98,
+      "changePct": 2.176267729834488,
       "healthyCount": 2,
       "totalCount": 2
     }
