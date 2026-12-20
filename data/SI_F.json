@@ -7,7 +7,7 @@
     "spotSource": "XAG=X",
     "typicalVolAnnual": 0.32
   },
-  "fetchedAt": "2026-12-20T06:41:49.801Z",
+  "fetchedAt": "2026-12-20T12:55:51.441Z",
   "sources": {
     "asset": "yahoo:SI=F",
     "sector": "yahoo:SIL"
@@ -11475,7 +11475,7 @@
     "source": "SI=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-20T06:41:49.438Z",
+    "fetchedAt": "2026-12-20T12:55:51.081Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",

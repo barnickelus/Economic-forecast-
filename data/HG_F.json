@@ -6,7 +6,7 @@
     "sectorETF": "COPX",
     "typicalVolAnnual": 0.25
   },
-  "fetchedAt": "2026-12-20T06:41:52.052Z",
+  "fetchedAt": "2026-12-20T12:55:53.544Z",
   "sources": {
     "asset": "yahoo:HG=F",
     "sector": "yahoo:COPX"
@@ -11482,7 +11482,7 @@
     "source": "HG=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-20T06:41:49.438Z",
+    "fetchedAt": "2026-12-20T12:55:51.081Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
