@@ -6,7 +6,7 @@
     "sectorETF": "QQQ",
     "typicalVolAnnual": 0.15
   },
-  "fetchedAt": "2026-12-20T12:55:52.555Z",
+  "fetchedAt": "2026-12-20T17:32:47.084Z",
   "sources": {
     "asset": "yahoo:SPY",
     "sector": "yahoo:QQQ"
@@ -11455,7 +11455,7 @@
     "source": "SPY"
   },
   "macro": {
-    "fetchedAt": "2026-12-20T12:55:51.081Z",
+    "fetchedAt": "2026-12-20T17:32:44.849Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
