@@ -6,7 +6,7 @@
     "sectorETF": "QQQ",
     "typicalVolAnnual": 0.15
   },
-  "fetchedAt": "2026-12-20T23:59:12.729Z",
+  "fetchedAt": "2026-12-21T03:57:29.279Z",
   "sources": {
     "asset": "yahoo:SPY",
     "sector": "yahoo:QQQ"
@@ -11455,7 +11455,7 @@
     "source": "SPY"
   },
   "macro": {
-    "fetchedAt": "2026-12-20T23:59:11.036Z",
+    "fetchedAt": "2026-12-21T03:57:28.084Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
@@ -11464,16 +11464,16 @@
       "✓ ^TNX"
     ],
     "dxy": {
-      "spot": 106.333,
+      "spot": 106.327,
       "prev": 106.29000091552734,
-      "change": 0.04299908447265466,
-      "changePct": 0.0404544962858996
+      "change": 0.03699908447265443,
+      "changePct": 0.034809562662492584
     },
     "oil": {
-      "spot": 81.09,
+      "spot": 81.16,
       "prev": 81.25,
-      "change": -0.1599999999999966,
-      "changePct": -0.1969230769230727
+      "change": -0.09000000000000341,
+      "changePct": -0.11076923076923496
     },
     "vix": {
       "spot": 17.39,
