@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T02:39:10.663Z",
+  "generatedAt": "2026-12-23T09:15:53.430Z",
   "tickers": [
     {
       "ticker": "SI=F",
       "filename": "SI_F.json",
       "name": "Silver",
       "assetClass": "commodity",
-      "spot": 41.77,
-      "changePct": 1.935228998661787,
+      "spot": 41.525,
+      "changePct": 1.3373326351312003,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -16,8 +16,8 @@
       "filename": "GC_F.json",
       "name": "Gold",
       "assetClass": "commodity",
-      "spot": 3620.7,
-      "changePct": 0.3714676070882419,
+      "spot": 3622.2,
+      "changePct": 0.413049953433046,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 46935.38,
-      "changePct": 4.337199437373399,
+      "spot": 47312.04,
+      "changePct": -1.3993961631194807,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -86,8 +86,8 @@
       "filename": "CL_F.json",
       "name": "Crude Oil",
       "assetClass": "commodity",
-      "spot": 84,
-      "changePct": -0.4031258627620761,
+      "spot": 82.3,
+      "changePct": -2.418776886968085,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -97,7 +97,7 @@
       "name": "10Y Treasury Yield",
       "assetClass": "macro",
       "spot": 5.011,
-      "changePct": 0.019955510428935022,
+      "changePct": 0.6426974866209806,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 106.163,
-      "changePct": 0.0028224734243214385,
+      "spot": 106.211,
+      "changePct": 0.048037242022840224,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -116,8 +116,8 @@
       "filename": "HG_F.json",
       "name": "Copper",
       "assetClass": "commodity",
-      "spot": 5.48,
-      "changePct": 1.6980566530484031,
+      "spot": 5.457,
+      "changePct": 1.2712217437381526,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -127,7 +127,7 @@
       "name": "^IRX",
       "assetClass": "equity",
       "spot": 4.33,
-      "changePct": 0.6274698319877633,
+      "changePct": 0.9324018298987367,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -136,8 +136,8 @@
       "filename": "BZ_F.json",
       "name": "BZ=F",
       "assetClass": "equity",
-      "spot": 90.78,
-      "changePct": -3.3226852770806725,
+      "spot": 89.02,
+      "changePct": -5.197019644918726,
       "healthyCount": 2,
       "totalCount": 2
     }
