@@ -4804,14 +4804,15 @@
   "p10": 44.924,
   "pct10": 4.12,
   "hit10": true,
-  "p20": null,
-  "pct20": null,
-  "hit20": null,
+  "p20": 40.977,
+  "pct20": -5.03,
+  "hit20": false,
   "dup": false,
   "momoDir": "bearish",
   "scoredFrom": "ohlc-v4",
   "momoHit5": true,
-  "momoHit10": false
+  "momoHit10": false,
+  "momoHit20": true
  },
  {
   "t": "2026-11-24 21:00",
@@ -5172,16 +5173,17 @@
   "p5": 42.938,
   "pct5": -4.42,
   "hit5": true,
-  "p10": null,
-  "pct10": null,
-  "hit10": null,
+  "p10": 40.977,
+  "pct10": -8.79,
+  "hit10": true,
   "p20": null,
   "pct20": null,
   "hit20": null,
   "dup": false,
   "momoDir": "bearish",
   "scoredFrom": "ohlc-v4",
-  "momoHit5": true
+  "momoHit5": true,
+  "momoHit10": true
  },
  {
   "t": "2026-12-09 21:00",
@@ -5345,9 +5347,9 @@
   },
   "source": "auto",
   "contractsSeen": 20,
-  "p5": null,
-  "pct5": null,
-  "hit5": null,
+  "p5": 40.977,
+  "pct5": -4.57,
+  "hit5": false,
   "p10": null,
   "pct10": null,
   "hit10": null,
@@ -5356,7 +5358,8 @@
   "hit20": null,
   "dup": false,
   "momoDir": "bearish",
-  "scoredFrom": "ohlc-v4"
+  "scoredFrom": "ohlc-v4",
+  "momoHit5": true
  },
  {
   "t": "2026-12-16 21:00",
@@ -5492,6 +5495,41 @@
   "hit20": null,
   "dup": false,
   "momoDir": "bullish",
+  "scoredFrom": "ohlc-v4"
+ },
+ {
+  "t": "2026-12-22 21:00",
+  "recorder": "v2",
+  "oddsAt": "2026-12-22T19:53:13.579Z",
+  "recordedAt": "2026-12-23T19:32:48.244Z",
+  "inputsAt": "2026-12-22T19:53:13.579Z",
+  "spot": 40.977,
+  "tilt": "bearish",
+  "confidence": 40,
+  "headline": "Iran/oil channel only: stagflation tilt, oil rising +2.9% with unclear (no deep anchors). One channel’s read — other channels not modeled he",
+  "flags": [
+   "physical-stress"
+  ],
+  "inputs": {
+   "oilChg": 2.93,
+   "oilChg5": 10.86,
+   "oilPct120": 40,
+   "chg": -2.26,
+   "regimeLevel": null
+  },
+  "source": "auto",
+  "contractsSeen": 20,
+  "p5": null,
+  "pct5": null,
+  "hit5": null,
+  "p10": null,
+  "pct10": null,
+  "hit10": null,
+  "p20": null,
+  "pct20": null,
+  "hit20": null,
+  "dup": false,
+  "momoDir": "bearish",
   "scoredFrom": "ohlc-v4"
  }
 ]
