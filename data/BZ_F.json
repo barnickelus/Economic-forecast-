@@ -6,7 +6,7 @@
     "sectorETF": "SPY",
     "typicalVolAnnual": 0.3
   },
-  "fetchedAt": "2026-12-24T21:42:35.921Z",
+  "fetchedAt": "2026-12-25T01:57:12.251Z",
   "sources": {
     "asset": "yahoo:BZ=F",
     "sector": "yahoo:SPY"
@@ -14,7 +14,7 @@
   "log": [
     "✓ BZ=F: $88.22 (-2.68%)",
     "✓ BZ=F history: 1258 bars (5.0y)",
-    "✓ sector SPY: $740.23 (+0.79%)"
+    "✓ sector SPY: $740.23 (+1.58%)"
   ],
   "asset": {
     "spot": 88.22,
@@ -11469,9 +11469,9 @@
   },
   "sector": {
     "spot": 740.23,
-    "prev": 734.4400024414062,
-    "change": 5.789997558593768,
-    "changePct": 0.7883554190058835
+    "prev": 728.7000122070312,
+    "change": 11.529987792968768,
+    "changePct": 1.5822680938411975
   },
   "sectorName": "SPY",
   "display": {
@@ -11482,7 +11482,7 @@
     "source": "BZ=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-24T21:42:33.684Z",
+    "fetchedAt": "2026-12-25T01:57:07.281Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",

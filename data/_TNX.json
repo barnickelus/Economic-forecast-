@@ -6,7 +6,7 @@
     "sectorETF": "TLT",
     "typicalVolAnnual": 0.2
   },
-  "fetchedAt": "2026-12-24T21:42:35.416Z",
+  "fetchedAt": "2026-12-25T01:57:11.152Z",
   "sources": {
     "asset": "yahoo:^TNX",
     "sector": "yahoo:TLT"
@@ -14,7 +14,7 @@
   "log": [
     "✓ ^TNX: $5.03 (+0.00%)",
     "✓ ^TNX history: 1255 bars (5.0y)",
-    "✓ sector TLT: $79.67 (-0.28%)"
+    "✓ sector TLT: $79.67 (-0.26%)"
   ],
   "asset": {
     "spot": 5.028,
@@ -11443,9 +11443,9 @@
   },
   "sector": {
     "spot": 79.67,
-    "prev": 79.88999938964844,
-    "change": -0.2199993896484358,
-    "changePct": -0.2753778837516698
+    "prev": 79.87999725341797,
+    "change": -0.20999725341796704,
+    "changePct": -0.2628909121663515
   },
   "sectorName": "TLT",
   "display": {
@@ -11456,7 +11456,7 @@
     "source": "^TNX"
   },
   "macro": {
-    "fetchedAt": "2026-12-24T21:42:33.684Z",
+    "fetchedAt": "2026-12-25T01:57:07.281Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",

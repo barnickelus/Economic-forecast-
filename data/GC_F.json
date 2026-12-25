@@ -7,7 +7,7 @@
     "spotSource": "XAU=X",
     "typicalVolAnnual": 0.15
   },
-  "fetchedAt": "2026-12-24T21:42:34.134Z",
+  "fetchedAt": "2026-12-25T01:57:08.324Z",
   "sources": {
     "asset": "yahoo:GC=F",
     "sector": "yahoo:GDX"
@@ -15,7 +15,7 @@
   "log": [
     "✓ GC=F: $3646.70 (+0.78%)",
     "✓ GC=F history: 1258 bars (5.0y)",
-    "✓ sector GDX: $77.72 (+0.70%)",
+    "✓ sector GDX: $77.72 (+2.20%)",
     "✗ spot XAU=X: HTTP 404"
   ],
   "asset": {
@@ -11471,9 +11471,9 @@
   },
   "sector": {
     "spot": 77.72,
-    "prev": 77.18000030517578,
-    "change": 0.5399996948242176,
-    "changePct": 0.6996627269875828
+    "prev": 76.05000305175781,
+    "change": 1.6699969482421864,
+    "changePct": 2.1959196334359468
   },
   "sectorName": "GDX",
   "display": {
@@ -11484,7 +11484,7 @@
     "source": "GC=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-24T21:42:33.684Z",
+    "fetchedAt": "2026-12-25T01:57:07.281Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
