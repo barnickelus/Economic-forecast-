@@ -7,7 +7,7 @@
     "spotSource": "XAU=X",
     "typicalVolAnnual": 0.15
   },
-  "fetchedAt": "2026-12-25T08:23:36.104Z",
+  "fetchedAt": "2026-12-25T15:51:23.265Z",
   "sources": {
     "asset": "yahoo:GC=F",
     "sector": "yahoo:GDX"
@@ -11484,7 +11484,7 @@
     "source": "GC=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-25T08:23:35.602Z",
+    "fetchedAt": "2026-12-25T15:51:22.564Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
@@ -11493,10 +11493,10 @@
       "✓ ^TNX"
     ],
     "dxy": {
-      "spot": 106.06,
+      "spot": 106.064,
       "prev": 106.37000274658203,
-      "change": -0.310002746582029,
-      "changePct": -0.29143812971462035
+      "change": -0.3060027465820383,
+      "changePct": -0.2876776710357573
     },
     "oil": {
       "spot": 80.93,

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T08:23:35.929Z",
+  "fetchedAt": "2026-12-25T15:51:22.978Z",
   "ticker": "SI=F",
   "sources": {
     "asset": "yahoo:SI=F",
@@ -26,10 +26,10 @@
   },
   "gold": null,
   "dxy": {
-    "spot": 106.06,
+    "spot": 106.064,
     "prev": 106.37000274658203,
-    "change": -0.310002746582029,
-    "changePct": -0.29143812971462035
+    "change": -0.3060027465820383,
+    "changePct": -0.2876776710357573
   },
   "copper": null,
   "oil": {
