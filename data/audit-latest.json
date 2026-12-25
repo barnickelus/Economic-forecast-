@@ -1,5 +1,5 @@
 {
- "audited_commit": "c78fa57a00bebfda36099a9ac71c32b519748796",
+ "audited_commit": "f3bf94367b146ceab4dae96f97c25f83c9eeb1a0",
  "entries": 163,
  "immutability": {
   "core_field_changes": [],
@@ -47,7 +47,7 @@
    "5+": 49
   }
  },
- "price_bars": 1258,
+ "price_bars": 1257,
  "price_path": "data/SI_F.json",
  "price_stability": {
   "changed": [],
@@ -78,7 +78,6 @@
      "engine_hits": 40,
      "engine_rate": 0.465,
      "independent_calls_each": [
-      11,
       6,
       11,
       7,
@@ -87,7 +86,8 @@
       9,
       8,
       8,
-      9
+      9,
+      11
      ],
      "independent_rate_max": 0.714,
      "independent_rate_min": 0.273,
@@ -102,7 +102,6 @@
      "engine_hits": 39,
      "engine_rate": 0.494,
      "independent_calls_each": [
-      3,
       3,
       4,
       3,
@@ -121,6 +120,7 @@
       5,
       4,
       4,
+      3,
       3
      ],
      "independent_rate_max": 1.0,
@@ -136,11 +136,11 @@
      "engine_hits": 35,
      "engine_rate": 0.393,
      "independent_calls_each": [
-      22,
       16,
       19,
       16,
-      16
+      16,
+      22
      ],
      "independent_rate_max": 0.688,
      "independent_rate_min": 0.188,
@@ -160,7 +160,6 @@
      "engine_hits": 16,
      "engine_rate": 0.41,
      "independent_calls_each": [
-      6,
       4,
       6,
       3,
@@ -169,7 +168,8 @@
       4,
       2,
       3,
-      4
+      4,
+      6
      ],
      "independent_rate_max": 0.667,
      "independent_rate_min": 0.25,
@@ -186,7 +186,6 @@
      "independent_calls_each": [
       2,
       2,
-      2,
       1,
       2,
       3,
@@ -203,6 +202,7 @@
       2,
       1,
       2,
+      2,
       2
      ],
      "independent_rate_max": 1.0,
@@ -218,11 +218,11 @@
      "engine_hits": 12,
      "engine_rate": 0.308,
      "independent_calls_each": [
-      10,
       8,
       8,
       6,
-      7
+      7,
+      10
      ],
      "independent_rate_max": 0.571,
      "independent_rate_min": 0.0,
@@ -242,7 +242,6 @@
      "engine_hits": 24,
      "engine_rate": 0.511,
      "independent_calls_each": [
-      5,
       2,
       5,
       4,
@@ -250,6 +249,7 @@
       6,
       5,
       6,
+      5,
       5,
       5
      ],
@@ -267,7 +267,6 @@
      "engine_rate": 0.525,
      "independent_calls_each": [
       1,
-      1,
       2,
       2,
       2,
@@ -284,6 +283,7 @@
       3,
       3,
       2,
+      1,
       1
      ],
      "independent_rate_max": 1.0,
@@ -299,11 +299,11 @@
      "engine_hits": 23,
      "engine_rate": 0.46,
      "independent_calls_each": [
-      12,
       8,
       11,
       10,
-      9
+      9,
+      12
      ],
      "independent_rate_max": 0.8,
      "independent_rate_min": 0.25,
