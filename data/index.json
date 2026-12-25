@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:57:07.846Z",
+  "generatedAt": "2026-12-25T08:23:35.929Z",
   "tickers": [
     {
       "ticker": "SI=F",
@@ -27,7 +27,7 @@
       "name": "Apple",
       "assetClass": "equity",
       "spot": 345.67,
-      "changePct": 1.2092262551240562,
+      "changePct": 0.946180940197742,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -37,7 +37,7 @@
       "name": "Nvidia",
       "assetClass": "equity",
       "spot": 141.83,
-      "changePct": 5.113768397511559,
+      "changePct": 0.724382117102033,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -47,7 +47,7 @@
       "name": "Tesla",
       "assetClass": "equity",
       "spot": 393.52,
-      "changePct": 0.34679628855328115,
+      "changePct": -0.12689432709327456,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -57,7 +57,7 @@
       "name": "S&P 500 ETF",
       "assetClass": "index",
       "spot": 740.23,
-      "changePct": 1.5822680938411975,
+      "changePct": 0.7883554190058835,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -67,7 +67,7 @@
       "name": "Nasdaq 100",
       "assetClass": "index",
       "spot": 680.84,
-      "changePct": 1.7409102819963072,
+      "changePct": 0.5285990879062734,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 49504.65,
-      "changePct": 5.331765141203371,
+      "spot": 49656.61,
+      "changePct": 0.9537259334280455,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 106.064,
-      "changePct": -0.2876776710357573,
+      "spot": 106.06,
+      "changePct": -0.29143812971462035,
       "healthyCount": 2,
       "totalCount": 2
     },
