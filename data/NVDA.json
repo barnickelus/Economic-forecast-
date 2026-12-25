@@ -6,7 +6,7 @@
     "sectorETF": "SMH",
     "typicalVolAnnual": 0.5
   },
-  "fetchedAt": "2026-12-25T15:51:23.743Z",
+  "fetchedAt": "2026-12-25T20:57:37.909Z",
   "sources": {
     "asset": "yahoo:NVDA",
     "sector": "yahoo:SMH"
@@ -11455,7 +11455,7 @@
     "source": "NVDA"
   },
   "macro": {
-    "fetchedAt": "2026-12-25T15:51:22.564Z",
+    "fetchedAt": "2026-12-25T20:57:35.815Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
