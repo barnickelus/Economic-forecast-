@@ -6,7 +6,7 @@
     "sectorETF": "COPX",
     "typicalVolAnnual": 0.25
   },
-  "fetchedAt": "2026-12-26T18:29:52.105Z",
+  "fetchedAt": "2026-12-26T22:15:21.109Z",
   "sources": {
     "asset": "yahoo:HG=F",
     "sector": "yahoo:COPX"
@@ -11482,7 +11482,7 @@
     "source": "HG=F"
   },
   "macro": {
-    "fetchedAt": "2026-12-26T18:29:47.573Z",
+    "fetchedAt": "2026-12-26T22:15:18.912Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
@@ -11491,16 +11491,16 @@
       "✓ ^TNX"
     ],
     "dxy": {
-      "spot": 106.064,
+      "spot": 106.124,
       "prev": 106.37000274658203,
-      "change": -0.3060027465820383,
-      "changePct": -0.2876776710357573
+      "change": -0.24600274658203602,
+      "changePct": -0.23127079085267843
     },
     "oil": {
-      "spot": 80.93,
+      "spot": 80.63,
       "prev": 81.29000091552734,
-      "change": -0.36000091552733693,
-      "changePct": -0.44286002149444254
+      "change": -0.6600009155273483,
+      "changePct": -0.8119091008661563
     },
     "vix": {
       "spot": 14.82,

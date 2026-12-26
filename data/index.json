@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:29:48.215Z",
+  "generatedAt": "2026-12-26T22:15:19.182Z",
   "tickers": [
     {
       "ticker": "SI=F",
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 49607,
-      "changePct": -0.49969564768749836,
+      "spot": 49240.38,
+      "changePct": -1.2350515769242,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -86,8 +86,8 @@
       "filename": "CL_F.json",
       "name": "Crude Oil",
       "assetClass": "commodity",
-      "spot": 80.93,
-      "changePct": -0.44286002149444254,
+      "spot": 80.63,
+      "changePct": -0.8119091008661563,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 106.064,
-      "changePct": -0.2876776710357573,
+      "spot": 106.124,
+      "changePct": -0.23127079085267843,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -136,8 +136,8 @@
       "filename": "BZ_F.json",
       "name": "BZ=F",
       "assetClass": "equity",
-      "spot": 88.22,
-      "changePct": -2.6806414616387917,
+      "spot": 87.94,
+      "changePct": -2.9895217653198305,
       "healthyCount": 2,
       "totalCount": 2
     }
