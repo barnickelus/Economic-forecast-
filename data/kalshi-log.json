@@ -93770,7 +93770,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27JAN-H26",
   "title": "Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting?",
@@ -93783,7 +93783,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27JAN-H25",
   "title": "Will the Federal Reserve Hike rates by 25bps at their January 2027 meeting?",
@@ -93796,20 +93796,20 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27JAN-H0",
   "title": "Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting?",
-  "yes": 11.5,
-  "yesBid": 11,
-  "yesAsk": 12,
+  "yes": 10.5,
+  "yesBid": 10,
+  "yesAsk": 11,
   "vol24": null,
   "openInterest": null,
   "closeTime": "2027-01-27T18:59:00Z"
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27JAN-C26",
   "title": "Will the Federal Reserve Cut rates by >25bps at their January 2027 meeting?",
@@ -93822,7 +93822,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27JAN-C25",
   "title": "Will the Federal Reserve Cut rates by 25bps at their January 2027 meeting?",
@@ -93835,7 +93835,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27MAR-H26",
   "title": "Will the Federal Reserve Hike rates by >25bps at their March 2027 meeting?",
@@ -93848,7 +93848,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27MAR-H25",
   "title": "Will the Federal Reserve Hike rates by 25bps at their March 2027 meeting?",
@@ -93861,7 +93861,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27MAR-H0",
   "title": "Will the Federal Reserve Hike rates by 0bps at their March 2027 meeting?",
@@ -93874,7 +93874,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27MAR-C26",
   "title": "Will the Federal Reserve Cut rates by >25bps at their March 2027 meeting?",
@@ -93887,12 +93887,12 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27MAR-C25",
   "title": "Will the Federal Reserve Cut rates by 25bps at their March 2027 meeting?",
-  "yes": 3,
-  "yesBid": 2,
+  "yes": 3.5,
+  "yesBid": 3,
   "yesAsk": 4,
   "vol24": null,
   "openInterest": null,
@@ -93900,7 +93900,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27APR-H26",
   "title": "Will the Federal Reserve Hike rates by >25bps at their April 2027 meeting?",
@@ -93913,7 +93913,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27APR-H25",
   "title": "Will the Federal Reserve Hike rates by 25bps at their April 2027 meeting?",
@@ -93926,7 +93926,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27APR-H0",
   "title": "Will the Federal Reserve Hike rates by 0bps at their April 2027 meeting?",
@@ -93939,7 +93939,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27APR-C26",
   "title": "Will the Federal Reserve Cut rates by >25bps at their April 2027 meeting?",
@@ -93952,7 +93952,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFEDDECISION",
   "ticker": "KXFEDDECISION-27APR-C25",
   "title": "Will the Federal Reserve Cut rates by 25bps at their April 2027 meeting?",
@@ -93965,7 +93965,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T6.00",
   "title": "Will the upper bound of the federal funds rate be above 6.00% following the Fed's Jan 27, 2027 meeting?",
@@ -93978,7 +93978,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T5.75",
   "title": "Will the upper bound of the federal funds rate be above 5.75% following the Fed's Jan 27, 2027 meeting?",
@@ -93991,7 +93991,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T5.50",
   "title": "Will the upper bound of the federal funds rate be above 5.50% following the Fed's Jan 27, 2027 meeting?",
@@ -94004,7 +94004,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T5.25",
   "title": "Will the upper bound of the federal funds rate be above 5.25% following the Fed's Jan 27, 2027 meeting?",
@@ -94017,7 +94017,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T5.00",
   "title": "Will the upper bound of the federal funds rate be above 5.00% following the Fed's Jan 27, 2027 meeting?",
@@ -94030,7 +94030,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T4.75",
   "title": "Will the upper bound of the federal funds rate be above 4.75% following the Fed's Jan 27, 2027 meeting?",
@@ -94043,7 +94043,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27JAN-T4.50",
   "title": "Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jan 27, 2027 meeting?",
@@ -94056,7 +94056,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T6.00",
   "title": "Will the upper bound of the federal funds rate be above 6.00% following the Fed's Mar 17, 2027 meeting?",
@@ -94069,7 +94069,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T5.75",
   "title": "Will the upper bound of the federal funds rate be above 5.75% following the Fed's Mar 17, 2027 meeting?",
@@ -94082,7 +94082,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T5.50",
   "title": "Will the upper bound of the federal funds rate be above 5.50% following the Fed's Mar 17, 2027 meeting?",
@@ -94095,7 +94095,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T5.25",
   "title": "Will the upper bound of the federal funds rate be above 5.25% following the Fed's Mar 17, 2027 meeting?",
@@ -94108,7 +94108,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T5.00",
   "title": "Will the upper bound of the federal funds rate be above 5.00% following the Fed's Mar 17, 2027 meeting?",
@@ -94121,7 +94121,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T4.75",
   "title": "Will the upper bound of the federal funds rate be above 4.75% following the Fed's Mar 17, 2027 meeting?",
@@ -94134,12 +94134,12 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27MAR-T4.50",
   "title": "Will the upper bound of the federal funds rate be above 4.50% following the Fed's Mar 17, 2027 meeting?",
-  "yes": 59.5,
-  "yesBid": 55.00000000000001,
+  "yes": 60,
+  "yesBid": 56.00000000000001,
   "yesAsk": 64,
   "vol24": null,
   "openInterest": null,
@@ -94147,7 +94147,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXFED",
   "ticker": "KXFED-27APR-T6.00",
   "title": "Will the upper bound of the federal funds rate be above 6.00% following the Fed's Apr 28, 2027 meeting?",
@@ -94160,7 +94160,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27AUG-T3.5",
   "title": "Will the rate of CPI inflation be above 3.5% for the year ending in August 2027?",
@@ -94173,7 +94173,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27AUG-T3.4",
   "title": "Will the rate of CPI inflation be above 3.4% for the year ending in August 2027?",
@@ -94186,7 +94186,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27AUG-T3.3",
   "title": "Will the rate of CPI inflation be above 3.3% for the year ending in August 2027?",
@@ -94199,7 +94199,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27AUG-T3.2",
   "title": "Will the rate of CPI inflation be above 3.2% for the year ending in August 2027?",
@@ -94212,7 +94212,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27AUG-T3.1",
   "title": "Will the rate of CPI inflation be above 3.1% for the year ending in August 2027?",
@@ -94225,7 +94225,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T3.0",
   "title": "Will the rate of CPI inflation be above 3.0% for the year ending in September 2027?",
@@ -94238,7 +94238,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.9",
   "title": "Will the rate of CPI inflation be above 2.9% for the year ending in September 2027?",
@@ -94251,7 +94251,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.8",
   "title": "Will the rate of CPI inflation be above 2.8% for the year ending in September 2027?",
@@ -94264,7 +94264,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.7",
   "title": "Will the rate of CPI inflation be above 2.7% for the year ending in September 2027?",
@@ -94277,7 +94277,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.6",
   "title": "Will the rate of CPI inflation be above 2.6% for the year ending in September 2027?",
@@ -94290,12 +94290,12 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.5",
   "title": "Will the rate of CPI inflation be above 2.5% for the year ending in September 2027?",
-  "yes": 27,
-  "yesBid": 26,
+  "yes": 27.5,
+  "yesBid": 27,
   "yesAsk": 28.000000000000004,
   "vol24": null,
   "openInterest": null,
@@ -94303,7 +94303,7 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.4",
   "title": "Will the rate of CPI inflation be above 2.4% for the year ending in September 2027?",
@@ -94316,20 +94316,20 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.3",
   "title": "Will the rate of CPI inflation be above 2.3% for the year ending in September 2027?",
-  "yes": 32.5,
-  "yesBid": 32,
-  "yesAsk": 33,
+  "yes": 33.5,
+  "yesBid": 33,
+  "yesAsk": 34,
   "vol24": null,
   "openInterest": null,
   "closeTime": "2027-10-14T12:29:00Z"
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.2",
   "title": "Will the rate of CPI inflation be above 2.2% for the year ending in September 2027?",
@@ -94342,13 +94342,13 @@
  },
  {
   "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T01:05:44.315Z",
+  "fetchedAt": "2026-12-26T18:00:14.430Z",
   "series": "KXCPIYOY",
   "ticker": "KXCPIYOY-27SEP-T2.1",
   "title": "Will the rate of CPI inflation be above 2.1% for the year ending in September 2027?",
-  "yes": 47,
+  "yes": 47.5,
   "yesBid": 46,
-  "yesAsk": 48,
+  "yesAsk": 49,
   "vol24": null,
   "openInterest": null,
   "closeTime": "2027-10-14T12:29:00Z"
