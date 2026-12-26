@@ -6,7 +6,7 @@
     "sectorETF": "XLK",
     "typicalVolAnnual": 0.25
   },
-  "fetchedAt": "2026-12-25T20:57:37.515Z",
+  "fetchedAt": "2026-12-26T00:47:59.874Z",
   "sources": {
     "asset": "yahoo:AAPL",
     "sector": "yahoo:XLK"
@@ -11455,7 +11455,7 @@
     "source": "AAPL"
   },
   "macro": {
-    "fetchedAt": "2026-12-25T20:57:35.815Z",
+    "fetchedAt": "2026-12-26T00:47:58.550Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
