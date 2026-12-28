@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T10:52:09.469Z",
+  "generatedAt": "2026-12-28T21:14:06.125Z",
   "tickers": [
     {
       "ticker": "SI=F",
       "filename": "SI_F.json",
       "name": "Silver",
       "assetClass": "commodity",
-      "spot": 41.86,
-      "changePct": -1.3294356713580395,
+      "spot": 42.075,
+      "changePct": -0.8226470585855035,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -16,8 +16,8 @@
       "filename": "GC_F.json",
       "name": "Gold",
       "assetClass": "commodity",
-      "spot": 3610.6,
-      "changePct": -0.9899347809044254,
+      "spot": 3607.6,
+      "changePct": -1.0722009404505637,
       "healthyCount": 2,
       "totalCount": 3
     },
@@ -26,8 +26,8 @@
       "filename": "AAPL.json",
       "name": "Apple",
       "assetClass": "equity",
-      "spot": 345.67,
-      "changePct": 0.946180940197742,
+      "spot": 343.76,
+      "changePct": -0.5525539831454575,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -36,8 +36,8 @@
       "filename": "NVDA.json",
       "name": "Nvidia",
       "assetClass": "equity",
-      "spot": 141.83,
-      "changePct": 0.724382117102033,
+      "spot": 141.85,
+      "changePct": 0.014100097784055781,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -46,8 +46,8 @@
       "filename": "TSLA.json",
       "name": "Tesla",
       "assetClass": "equity",
-      "spot": 393.52,
-      "changePct": -0.12689432709327456,
+      "spot": 385.83,
+      "changePct": -1.9541546118016184,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -56,8 +56,8 @@
       "filename": "SPY.json",
       "name": "S&P 500 ETF",
       "assetClass": "index",
-      "spot": 740.23,
-      "changePct": 0.7883554190058835,
+      "spot": 738.64,
+      "changePct": -0.21479547042166,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -66,8 +66,8 @@
       "filename": "QQQ.json",
       "name": "Nasdaq 100",
       "assetClass": "index",
-      "spot": 680.84,
-      "changePct": 0.5285990879062734,
+      "spot": 678.67,
+      "changePct": -0.3187278611528303,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -76,8 +76,8 @@
       "filename": "BTC-USD.json",
       "name": "Bitcoin",
       "assetClass": "crypto",
-      "spot": 48141.64,
-      "changePct": -2.2246451691829443,
+      "spot": 48598.7,
+      "changePct": -1.2963593093955958,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -86,8 +86,8 @@
       "filename": "CL_F.json",
       "name": "Crude Oil",
       "assetClass": "commodity",
-      "spot": 81.25,
-      "changePct": 0.39540305649023155,
+      "spot": 80.2,
+      "changePct": -0.9020144599321003,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -96,8 +96,8 @@
       "filename": "_TNX.json",
       "name": "10Y Treasury Yield",
       "assetClass": "macro",
-      "spot": 5.028,
-      "changePct": 0.0000024278105617425565,
+      "spot": 5.036,
+      "changePct": 0.15911142133134243,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -106,8 +106,8 @@
       "filename": "DX-Y.NYB.json",
       "name": "US Dollar Index",
       "assetClass": "macro",
-      "spot": 106.337,
-      "changePct": 0.2611752289106182,
+      "spot": 106.445,
+      "changePct": 0.36300438456407214,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -116,8 +116,8 @@
       "filename": "HG_F.json",
       "name": "Copper",
       "assetClass": "commodity",
-      "spot": 5.4695,
-      "changePct": 0.2658125847249175,
+      "spot": 5.4815,
+      "changePct": 0.48579425599590303,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -126,8 +126,8 @@
       "filename": "_IRX.json",
       "name": "^IRX",
       "assetClass": "equity",
-      "spot": 4.33,
-      "changePct": -0.11534113270988315,
+      "spot": 4.31,
+      "changePct": -0.46189201058777635,
       "healthyCount": 2,
       "totalCount": 2
     },
@@ -136,8 +136,8 @@
       "filename": "BZ_F.json",
       "name": "BZ=F",
       "assetClass": "equity",
-      "spot": 88.7,
-      "changePct": -2.3127786136315063,
+      "spot": 88.15,
+      "changePct": -2.918505465519921,
       "healthyCount": 2,
       "totalCount": 2
     }
