@@ -6,7 +6,7 @@
     "sectorETF": "SPY",
     "typicalVolAnnual": 0.3
   },
-  "fetchedAt": "2027-01-01T10:29:20.049Z",
+  "fetchedAt": "2027-01-01T18:24:00.466Z",
   "sources": {
     "asset": "yahoo:BZ=F",
     "sector": "yahoo:SPY"
@@ -11473,7 +11473,7 @@
     "source": "BZ=F"
   },
   "macro": {
-    "fetchedAt": "2027-01-01T10:29:16.122Z",
+    "fetchedAt": "2027-01-01T18:23:57.367Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
