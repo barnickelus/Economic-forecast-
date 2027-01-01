@@ -7,7 +7,7 @@
     "spotSource": "XAU=X",
     "typicalVolAnnual": 0.15
   },
-  "fetchedAt": "2027-01-01T18:23:58.017Z",
+  "fetchedAt": "2027-01-01T23:54:36.167Z",
   "sources": {
     "asset": "yahoo:GC=F",
     "sector": "yahoo:GDX"
@@ -11475,7 +11475,7 @@
     "source": "GC=F"
   },
   "macro": {
-    "fetchedAt": "2027-01-01T18:23:57.367Z",
+    "fetchedAt": "2027-01-01T23:54:35.461Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
