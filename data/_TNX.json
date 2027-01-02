@@ -6,7 +6,7 @@
     "sectorETF": "TLT",
     "typicalVolAnnual": 0.2
   },
-  "fetchedAt": "2027-01-02T03:49:54.860Z",
+  "fetchedAt": "2027-01-02T10:56:08.959Z",
   "sources": {
     "asset": "yahoo:^TNX",
     "sector": "yahoo:TLT"
@@ -11456,7 +11456,7 @@
     "source": "^TNX"
   },
   "macro": {
-    "fetchedAt": "2027-01-02T03:49:52.033Z",
+    "fetchedAt": "2027-01-02T10:56:06.857Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
