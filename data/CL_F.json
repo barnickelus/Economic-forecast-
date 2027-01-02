@@ -6,7 +6,7 @@
     "sectorETF": "XLE",
     "typicalVolAnnual": 0.4
   },
-  "fetchedAt": "2027-01-01T23:54:37.695Z",
+  "fetchedAt": "2027-01-02T03:49:54.668Z",
   "sources": {
     "asset": "yahoo:CL=F",
     "sector": "yahoo:XLE"
@@ -11464,7 +11464,7 @@
     "source": "CL=F"
   },
   "macro": {
-    "fetchedAt": "2027-01-01T23:54:35.461Z",
+    "fetchedAt": "2027-01-02T03:49:52.033Z",
     "log": [
       "✓ DX-Y.NYB",
       "✓ CL=F",
